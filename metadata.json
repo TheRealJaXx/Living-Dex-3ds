@@ -1,0 +1,6 @@
+{
+  "name": "Living Dex",
+  "description": "A creature collection and box-storage Living Dex companion app for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

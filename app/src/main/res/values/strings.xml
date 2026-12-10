@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Living Dex</string>
+    <string name="living_dex_badge">COMPANION EDITION</string>
+    <string name="living_dex_headline">Living Dex</string>
+    <string name="living_dex_subtitle">Your tactile creature archive, box organizer, and collection tracker—crafted natively for Android.</string>
+    <string name="living_dex_engine_note_title">Built natively with Jetpack Compose</string>
+    <string name="living_dex_engine_note_body">This workspace builds native Kotlin &amp; Jetpack Compose Android apps (Godot Engine projects aren\'t supported here), using custom Canvas graphics, spring motion, and bundled artwork for a crisp, game-inspired look.</string>
+    <string name="living_dex_preview_label">Interactive Box Preview</string>
+    <string name="living_dex_box_title">Box 01 · Kanto Core</string>
+    <string name="living_dex_caught_count">18 / 30 Captured</string>
+    <string name="living_dex_ready_cta">Tap any slot to cycle Empty, Caught, or Shiny</string>
+    <string name="living_dex_reset">Reset</string>
+    <string name="living_dex_legend_empty">Missing</string>
+    <string name="living_dex_legend_caught">Caught</string>
+    <string name="living_dex_legend_shiny">Shiny</string>
+    <string name="living_dex_banner_desc">Living Dex isometric collector vault illustration</string>
+    <string name="living_dex_logo_desc">Living Dex emblem</string>
+    <string name="living_dex_slot_desc">Dex slot %1$03d, status %2$s</string>
+</resources>

@@ -1,0 +1,807 @@
+1|Bulbasaur|1|Grass,Poison|Bulbasaur -> Lv. 16 -> Ivysaur -> Lv. 32 -> Venusaur|R/B/FR/LG: Pallet Town (Starter); Yellow: Cerulean City (Gift); HG/SS: Pallet Town (Oak Gift post-Red); X/Y: Lumiose City (Sycamore Gift); US/UM: Melemele Island (Friday Island Scan)
+2|Ivysaur|1|Grass,Poison|Bulbasaur -> Lv. 16 -> Ivysaur -> Lv. 32 -> Venusaur|R/B/Y/FR/LG/HG/SS: Evolve Bulbasaur at Lv. 16; X/Y: Friend Safari (Grass)
+3|Venusaur|1|Grass,Poison|Bulbasaur -> Lv. 16 -> Ivysaur -> Lv. 32 -> Venusaur|All Gen 1–7: Evolve Ivysaur at Lv. 32
+4|Charmander|1|Fire|Charmander -> Lv. 16 -> Charmeleon -> Lv. 36 -> Charizard|R/B/FR/LG: Pallet Town (Starter); Yellow: Route 24 (Gift); HG/SS: Pallet Town (Oak Gift post-Red); X/Y: Lumiose City (Sycamore Gift); US/UM: Route 3 (Sunday Island Scan)
+5|Charmeleon|1|Fire|Charmander -> Lv. 16 -> Charmeleon -> Lv. 36 -> Charizard|R/B/Y/FR/LG/HG/SS: Evolve Charmander at Lv. 16; X/Y: Friend Safari (Fire)
+6|Charizard|1|Fire,Flying|Charmander -> Lv. 16 -> Charmeleon -> Lv. 36 -> Charizard|All Gen 1–7: Evolve Charmeleon at Lv. 36
+7|Squirtle|1|Water|Squirtle -> Lv. 16 -> Wartortle -> Lv. 36 -> Blastoise|R/B/FR/LG: Pallet Town (Starter); Yellow: Vermilion City (Gift); HG/SS: Pallet Town (Oak Gift post-Red); X/Y: Lumiose City (Sycamore Gift); US/UM: Seaward Cave (Monday Island Scan)
+8|Wartortle|1|Water|Squirtle -> Lv. 16 -> Wartortle -> Lv. 36 -> Blastoise|R/B/Y/FR/LG/HG/SS: Evolve Squirtle at Lv. 16; X/Y: Friend Safari (Water)
+9|Blastoise|1|Water|Squirtle -> Lv. 16 -> Wartortle -> Lv. 36 -> Blastoise|All Gen 1–7: Evolve Wartortle at Lv. 36
+10|Caterpie|1|Bug|Caterpie -> Lv. 7 -> Metapod -> Lv. 10 -> Butterfree|R/B/Y/FR/LG: Viridian Forest; HG/SS: National Park, Route 30; X/Y: Santalune Forest; S/M/US/UM: Route 1, Melemele Meadow
+11|Metapod|1|Bug|Caterpie -> Lv. 7 -> Metapod -> Lv. 10 -> Butterfree|R/B/Y/FR/LG: Viridian Forest; HG/SS: Ilex Forest; X/Y: Santalune Forest; S/M/US/UM: Route 1, Lush Jungle
+12|Butterfree|1|Bug,Flying|Caterpie -> Lv. 7 -> Metapod -> Lv. 10 -> Butterfree|HG/SS: Bug Catching Contest; B/W: Route 12; X/Y: Friend Safari; S/M/US/UM: Melemele Meadow, Lush Jungle (SOS)
+13|Weedle|1|Bug,Poison|Weedle -> Lv. 7 -> Kakuna -> Lv. 10 -> Beedrill|R/B/FR/LG: Viridian Forest; HG/SS: National Park, Route 30; B2: Pinwheel Forest; X/Y: Santalune Forest
+14|Kakuna|1|Bug,Poison|Weedle -> Lv. 7 -> Kakuna -> Lv. 10 -> Beedrill|R/B/FR/LG: Viridian Forest; HG/SS: Ilex Forest; X/Y: Santalune Forest; OR/AS: Evolve Weedle
+15|Beedrill|1|Bug,Poison|Weedle -> Lv. 7 -> Kakuna -> Lv. 10 -> Beedrill|HG/SS: Bug Catching Contest; B2: Pinwheel Forest; X/Y/OR/AS/US/UM: Evolve Kakuna at Lv. 10
+16|Pidgey|1|Normal,Flying|Pidgey -> Lv. 18 -> Pidgeotto -> Lv. 36 -> Pidgeot|R/B/Y/FR/LG: Route 1, Route 2; HG/SS: Route 29, Route 30; X/Y: Route 2, Route 3; OR/AS: Evolve Pidgeotto (Breed); US/UM: Route 10 (Trade/Scan)
+17|Pidgeotto|1|Normal,Flying|Pidgey -> Lv. 18 -> Pidgeotto -> Lv. 36 -> Pidgeot|R/B/Y/FR/LG: Route 14/15; HG/SS: Route 37; X/Y: Friend Safari; B/W: Route 12 (Swarm)
+18|Pidgeot|1|Normal,Flying|Pidgey -> Lv. 18 -> Pidgeotto -> Lv. 36 -> Pidgeot|All Gen 1–7: Evolve Pidgeotto at Lv. 36
+19|Rattata|1|Normal|Rattata -> Lv. 20 -> Raticate (Alolan: Lv. 20 at Night)|R/B/Y/FR/LG: Route 1; HG/SS: Sprout Tower; B2/W2: Castelia Sewers; S/M/US/UM: Route 1 (Alolan Form - Night)
+20|Raticate|1|Normal|Rattata -> Lv. 20 -> Raticate (Alolan: Lv. 20 at Night)|FR/LG: Route 16–18; HG/SS: Burned Tower; B2/W2: Dreamyard; S/M/US/UM: Poni Plains (Alolan Form - Night)
+21|Spearow|1|Normal,Flying|Spearow -> Lv. 20 -> Fearow|R/B/Y/FR/LG: Route 3, Route 22; HG/SS: Route 33; D/P/Pt: Route 225; S/M/US/UM: Route 2, Route 3
+22|Fearow|1|Normal,Flying|Spearow -> Lv. 20 -> Fearow|FR/LG: Route 17/18; HG/SS: Route 9/10; B/W: Route 15; X/Y: Victory Road; S/M/US/UM: Route 10, Mount Hokulani
+23|Ekans|1|Poison|Ekans -> Lv. 22 -> Arbok|Red/FR/SS: Route 4, Route 8–11; HG/SS: Route 32; X/Y: Route 14 (Horde); US/UM: Route 2 (Rare)
+24|Arbok|1|Poison|Ekans -> Lv. 22 -> Arbok|Red/FR: Victory Road; HG/SS: Route 3; X/Y: Route 19 (Horde); US/UM: Poni Plains
+25|Pikachu|1|Electric|Pichu -> High Friendship -> Pikachu -> Thunder Stone -> Raichu|R/B/Y/FR/LG: Viridian Forest; D/P/Pt: Trophy Garden; X/Y: Santalune Forest, Route 3; OR/AS: Safari Zone; S/M/US/UM: Route 1 (SOS from Pichu), Pikachu Valley (USUM)
+26|Raichu|1|Electric|Pichu -> High Friendship -> Pikachu -> Thunder Stone -> Raichu (Alolan in Alola)|R/B/FR/LG/HG/SS/B/W/X/Y/OR/AS: Use Thunder Stone on Pikachu; S/M/US/UM: Evolves into Alolan Raichu (Ultra Space Wilds for Kantonian Raichu)
+27|Sandshrew|1|Ground|Sandshrew -> Lv. 22 -> Sandslash (Alolan: Ice Stone)|Blue/LG: Route 4; HG/SS: Union Cave; B/W/B2/W2: Relic Castle; X/Y: Route 18; OR/AS: Route 111; Moon/UM: Tapu Village (Alolan)
+28|Sandslash|1|Ground|Sandshrew -> Lv. 22 -> Sandslash (Alolan: Ice Stone)|Blue/LG: Victory Road; B/W: Relic Castle; X/Y: Route 18, Victory Road; Moon/UM: Mount Lanakila (Use Ice Stone on Alolan Sandshrew)
+29|Nidoran F|1|Poison|Nidoran F -> Lv. 16 -> Nidorina -> Moon Stone -> Nidoqueen|R/B/FR/LG: Route 3; HG/SS: Route 35; D/P/Pt: Route 201 (Pokeradar); X/Y: Route 11 (Horde)
+30|Nidorina|1|Poison|Nidoran F -> Lv. 16 -> Nidorina -> Moon Stone -> Nidoqueen|R/B/Y/FR/LG: Safari Zone; HG/SS: Route 13–15; D/P/Pt: Valor Lakefront
+31|Nidoqueen|1|Poison,Ground|Nidoran F -> Lv. 16 -> Nidorina -> Moon Stone -> Nidoqueen|All Gen 1–7: Use Moon Stone on Nidorina
+32|Nidoran M|1|Poison|Nidoran M -> Lv. 16 -> Nidorino -> Moon Stone -> Nidoking|R/B/FR/LG: Route 3; HG/SS: Route 35; D/P/Pt: Route 201 (Pokeradar); X/Y: Route 11 (Horde)
+33|Nidorino|1|Poison|Nidoran M -> Lv. 16 -> Nidorino -> Moon Stone -> Nidoking|R/B/Y/FR/LG: Safari Zone; HG/SS: Route 13–15; D/P/Pt: Valor Lakefront
+34|Nidoking|1|Poison,Ground|Nidoran M -> Lv. 16 -> Nidorino -> Moon Stone -> Nidoking|All Gen 1–7: Use Moon Stone on Nidorino
+35|Clefairy|1|Fairy|Cleffa -> High Friendship -> Clefairy -> Moon Stone -> Clefable|R/B/Y/FR/LG/HG/SS: Mt. Moon; D/P/Pt: Mt. Coronet; B/W/B2/W2: Giant Chasm; X/Y: Friend Safari; S/M/US/UM: Mount Hokulani (SOS from Cleffa)
+36|Clefable|1|Fairy|Cleffa -> High Friendship -> Clefairy -> Moon Stone -> Clefable|B/W/B2/W2: Giant Chasm (Rustling Grass); All Gen 1–7: Use Moon Stone on Clefairy
+37|Vulpix|1|Fire|Vulpix -> Fire Stone -> Ninetales (Alolan: Ice Stone)|Blue/Y/LG/SS: Route 7/8, Pokemon Mansion; B/W/B2/W2: Abundant Shrine; OR/AS: Mt. Pyre; Sun/US: Mount Lanakila (Alolan Form)
+38|Ninetales|1|Fire|Vulpix -> Fire Stone -> Ninetales (Alolan: Ice Stone)|All Gen 1–7: Use Fire Stone on Kantonian Vulpix; Sun/US: Use Ice Stone on Alolan Vulpix
+39|Jigglypuff|1|Normal,Fairy|Igglybuff -> High Friendship -> Jigglypuff -> Moon Stone -> Wigglytuff|R/B/Y/FR/LG: Route 3; D/P/Pt: Trophy Garden; B/W/B2/W2: Route 14; X/Y: Route 20; OR/AS: Route 115; S/M/US/UM: Route 4/6 (SOS from Igglybuff)
+40|Wigglytuff|1|Normal,Fairy|Igglybuff -> High Friendship -> Jigglypuff -> Moon Stone -> Wigglytuff|All Gen 1–7: Use Moon Stone on Jigglypuff
+41|Zubat|1|Poison,Flying|Zubat -> Lv. 22 -> Golbat -> High Friendship -> Crobat|R/B/Y/FR/LG: Mt. Moon; D/P/Pt/HG/SS: Most Caves; B2/W2: Castelia Sewers; X/Y: Connecting Cave; OR/AS: Granite Cave; S/M/US/UM: Ten Carat Hill, Hau'oli Cemetery
+42|Golbat|1|Poison,Flying|Zubat -> Lv. 22 -> Golbat -> High Friendship -> Crobat|D/P/Pt/HG/SS/B2/W2/X/Y/OR/AS: Victory Road, Giant Chasm; S/M/US/UM: Resolution Cave, Vast Poni Canyon
+43|Oddish|1|Grass,Poison|Oddish -> Lv. 21 -> Gloom -> Leaf Stone -> Vileplume (or Sun Stone -> Bellossom)|R/Y/FR/HG/SS: Ilex Forest, Route 5–7; X/Y: Route 6; OR/AS: Route 110, 117, 119
+44|Gloom|1|Grass,Poison|Oddish -> Lv. 21 -> Gloom -> Leaf Stone -> Vileplume (or Sun Stone -> Bellossom)|D/P/Pt: Route 224, Route 229; X/Y: Friend Safari; OR/AS: Route 119, 121
+45|Vileplume|1|Grass,Poison|Oddish -> Lv. 21 -> Gloom -> Leaf Stone -> Vileplume|All Gen 1–7: Use Leaf Stone on Gloom
+46|Paras|1|Bug,Grass|Paras -> Lv. 24 -> Parasect|R/B/Y/FR/LG: Mt. Moon; HG/SS: Ilex Forest; X/Y: Friend Safari; OR/AS: Petalburg Woods (DexNav); S/M/US/UM: Brooklet Hill, Lush Jungle
+47|Parasect|1|Bug,Grass|Paras -> Lv. 24 -> Parasect|FR/LG: Cerulean Cave; HG/SS: Mt. Silver; S/M/US/UM: Evolve Paras at Lv. 24
+48|Venonat|1|Bug,Poison|Venonat -> Lv. 31 -> Venomoth|R/B/Y/FR/LG: Safari Zone; HG/SS: National Park; D/P/Pt: Route 229; OR/AS: Mirage Forest
+49|Venomoth|1|Bug,Poison|Venonat -> Lv. 31 -> Venomoth|D/P/Pt: Route 229; B/W: Dreamyard; X/Y: Friend Safari; OR/AS: Mirage Forest
+50|Diglett|1|Ground|Diglett -> Lv. 26 -> Dugtrio|R/B/Y/FR/LG/HG/SS: Diglett's Cave; X/Y: Friend Safari; S/M/US/UM: Verdant Cavern, Diglett's Tunnel (Alolan Form)
+51|Dugtrio|1|Ground|Diglett -> Lv. 26 -> Dugtrio|R/B/Y/FR/LG/HG/SS: Diglett's Cave; X/Y: Route 13; S/M/US/UM: Haina Desert, Resolution Cave (Alolan Form)
+52|Meowth|1|Normal|Meowth -> Lv. 28 -> Persian (Alolan: High Friendship)|Blue/FR/LG/SS: Route 5–8; D/P/Pt: Trophy Garden; S/M/US/UM: Route 1, Malie Garden (Alolan Form)
+53|Persian|1|Normal|Meowth -> Lv. 28 -> Persian (Alolan: High Friendship)|FR/LG: Kindle Road; S/M/US/UM: Malie Garden (Evolve Alolan Meowth w/ High Friendship)
+54|Psyduck|1|Water|Psyduck -> Lv. 33 -> Golduck|R/B/Y/FR/LG/HG/SS: Route 35, Seafoam Islands; D/P/Pt: Lake Verity; B2/W2: Floccesy Ranch; X/Y: Route 7; OR/AS: Safari Zone; S/M/US/UM: Brooklet Hill, Malie Garden
+55|Golduck|1|Water|Psyduck -> Lv. 33 -> Golduck|D/P/Pt: Route 225, Resort Area; B/W: Route 14; B2/W2: Route 23; X/Y: Route 21; S/M/US/UM: Vast Poni Canyon, Poni Meadow
+56|Mankey|1|Fighting|Mankey -> Lv. 28 -> Primeape|Red/FR/HG: Route 3, Route 9; D/P/Pt: Route 225/226; X/Y: Friend Safari; OR/AS: Jagged Pass (DexNav); S/M/US/UM: Route 3
+57|Primeape|1|Fighting|Mankey -> Lv. 28 -> Primeape|FR/LG: Cerulean Cave; X/Y: Friend Safari; S/M/US/UM: Poni Plains, Route 3 (SOS)
+58|Growlithe|1|Fire|Growlithe -> Fire Stone -> Arcanine|Red/FR/HG: Route 7, Route 36; B2/W2: Virbank Complex; X/Y: Friend Safari; S/M/US/UM: Route 2
+59|Arcanine|1|Fire|Growlithe -> Fire Stone -> Arcanine|All Gen 1–7: Use Fire Stone on Growlithe
+60|Poliwag|1|Water|Poliwag -> Lv. 25 -> Poliwhirl -> Water Stone -> Poliwrath (or Trade w/ King's Rock -> Politoed)|R/B/Y/FR/LG/HG/SS: Route 22, Violet City; B/W/B2/W2: Route 6; X/Y: Route 14–16, 19; S/M/US/UM: Brooklet Hill, Malie Garden
+61|Poliwhirl|1|Water|Poliwag -> Lv. 25 -> Poliwhirl -> Water Stone -> Poliwrath (or Trade w/ King's Rock -> Politoed)|X/Y: Route 14–16, 21; S/M/US/UM: Malie Garden (SOS / Rain)
+62|Poliwrath|1|Water,Fighting|Poliwag -> Lv. 25 -> Poliwhirl -> Water Stone -> Poliwrath|All Gen 1–7: Use Water Stone on Poliwhirl
+63|Abra|1|Psychic|Abra -> Lv. 16 -> Kadabra -> Link Trade -> Alakazam|R/B/Y/FR/LG: Route 24; D/P/Pt: Route 203; HG/SS: Route 34; X/Y: Route 5; OR/AS: Granite Cave; S/M/US/UM: Hau'oli City, Route 2
+64|Kadabra|1|Psychic|Abra -> Lv. 16 -> Kadabra -> Link Trade -> Alakazam|FR/LG: Cerulean Cave; D/P/Pt: Route 215; X/Y: Friend Safari; S/M/US/UM: Evolve Abra at Lv. 16
+65|Alakazam|1|Psychic|Abra -> Lv. 16 -> Kadabra -> Link Trade -> Alakazam|All Gen 1–7: Link Trade Kadabra
+66|Machop|1|Fighting|Machop -> Lv. 28 -> Machoke -> Link Trade -> Machamp|FR/LG/HG/SS: Rock Tunnel, Mt. Mortar; D/P/Pt: Route 207; X/Y: Glittering Cave; OR/AS: Fiery Path; S/M/US/UM: Ten Carat Hill
+67|Machoke|1|Fighting|Machop -> Lv. 28 -> Machoke -> Link Trade -> Machamp|D/P/Pt: Victory Road, Route 226; X/Y: Friend Safari; S/M/US/UM: Vast Poni Canyon, Poni Grove
+68|Machamp|1|Fighting|Machop -> Lv. 28 -> Machoke -> Link Trade -> Machamp|All Gen 1–7: Link Trade Machoke
+69|Bellsprout|1|Grass,Poison|Bellsprout -> Lv. 21 -> Weepinbell -> Leaf Stone -> Victreebel|Blue/Y/LG/HG/SS: Route 31, Sprout Tower; D/P/Pt: Route 224; X/Y: Route 14
+70|Weepinbell|1|Grass,Poison|Bellsprout -> Lv. 21 -> Weepinbell -> Leaf Stone -> Victreebel|HG/SS: Route 44; D/P/Pt: Route 224, Route 229; X/Y: Route 14, Route 19
+71|Victreebel|1|Grass,Poison|Bellsprout -> Lv. 21 -> Weepinbell -> Leaf Stone -> Victreebel|All Gen 1–7: Use Leaf Stone on Weepinbell
+72|Tentacool|1|Water,Poison|Tentacool -> Lv. 30 -> Tentacruel|All Gen 1–7: Surfing across Kanto, Johto, Hoenn, Sinnoh, Kalos, and Alola seas
+73|Tentacruel|1|Water,Poison|Tentacool -> Lv. 30 -> Tentacruel|D/P/Pt/HG/SS/X/Y/OR/AS/S/M/US/UM: Surfing on late-game water routes or evolve Tentacool at Lv. 30
+74|Geodude|1|Rock,Ground|Geodude -> Lv. 25 -> Graveler -> Link Trade -> Golem|R/B/Y/FR/LG/HG/SS/D/P/Pt: Mt. Moon, Oreburgh Gate; X/Y: Route 18; OR/AS: Granite Cave; S/M/US/UM: Route 12 (Alolan Form)
+75|Graveler|1|Rock,Ground|Geodude -> Lv. 25 -> Graveler -> Link Trade -> Golem|D/P/Pt/HG/SS/X/Y: Victory Road, Terminus Cave; S/M/US/UM: Mount Hokulani, Route 17 (Alolan Form)
+76|Golem|1|Rock,Ground|Geodude -> Lv. 25 -> Graveler -> Link Trade -> Golem|All Gen 1–7: Link Trade Graveler
+77|Ponyta|1|Fire|Ponyta -> Lv. 40 -> Rapidash|FR/LG/HG/SS: Mt. Ember, Route 26; D/P/Pt: Route 206, 210, 214; X/Y: Friend Safari; OR/AS: Jagged Pass (DexNav)
+78|Rapidash|1|Fire|Ponyta -> Lv. 40 -> Rapidash|HG/SS: Mt. Silver; B/W/B2/W2: Route 12; X/Y: Friend Safari
+79|Slowpoke|1|Water,Psychic|Slowpoke -> Lv. 37 -> Slowbro (or Trade w/ King's Rock -> Slowking)|R/B/Y/LG/HG/SS: Slowpoke Well; X/Y: Azure Bay, Route 12; S/M/US/UM: Route 1, Kala'e Bay, Route 15
+80|Slowbro|1|Water,Psychic|Slowpoke -> Lv. 37 -> Slowbro|HG/SS: Slowpoke Well; B/W: Abundant Shrine; S/M/US/UM: Kala'e Bay (SOS)
+81|Magnemite|1|Electric,Steel|Magnemite -> Lv. 30 -> Magneton -> Level up in Special Magnetic Field -> Magnezone|FR/LG: Power Plant; HG/SS: Route 38; B2/W2: Virbank Complex; OR/AS: New Mauville; S/M/US/UM: Trainers' School, Route 1, Malie City
+82|Magneton|1|Electric,Steel|Magnemite -> Lv. 30 -> Magneton -> Level up in Special Magnetic Field -> Magnezone|FR/LG: Cerulean Cave; B2/W2: P2 Laboratory; X/Y: Lost Hotel; OR/AS: New Mauville
+83|Farfetch'd|1|Normal,Flying|No evolution|R/B/FR/LG: Vermilion City (Trade); HG/SS: Route 38; B/W/B2/W2: Route 1; X/Y: Route 22, Santalune City (Trade)
+84|Doduo|1|Normal,Flying|Doduo -> Lv. 31 -> Dodrio|FR/LG/HG/SS: Route 26–28; D/P/Pt: Route 201 (Swarm); X/Y: Route 5; OR/AS: Safari Zone
+85|Dodrio|1|Normal,Flying|Doduo -> Lv. 31 -> Dodrio|HG/SS: Mt. Silver; X/Y: Friend Safari; OR/AS: Safari Zone
+86|Seel|1|Water|Seel -> Lv. 34 -> Dewgong|FR/LG/HG/SS: Seafoam Islands, Whirl Islands; D/P: Route 226; B2/W2: Seaside Cave; OR/AS: Mirage Island; US/UM: Seaward Cave (SOS)
+87|Dewgong|1|Water,Ice|Seel -> Lv. 34 -> Dewgong|B/W/B2/W2: Giant Chasm; X/Y: Friend Safari; US/UM: Evolve Seel at Lv. 34
+88|Grimer|1|Poison|Grimer -> Lv. 38 -> Muk|FR/LG/HG/SS: Pokemon Mansion, Route 16; B2/W2: Castelia Sewers; OR/AS: Fiery Path; S/M/US/UM: Hau'oli City, Malie City (Alolan Form)
+89|Muk|1|Poison|Grimer -> Lv. 38 -> Muk|B2/W2: Castelia Sewers; X/Y: Friend Safari; S/M/US/UM: Route 17 (Alolan Form)
+90|Shellder|1|Water|Shellder -> Water Stone -> Cloyster|FR/HG/SS: Vermilion City, Olivine City; B/W/B2/W2: Undella Bay; X: Route 8, Ambrette Town; S/M/US/UM: Kala'e Bay (Fishing)
+91|Cloyster|1|Water,Ice|Shellder -> Water Stone -> Cloyster|B/W/B2/W2: Undella Bay (Rippling Water); All Gen 1–7: Use Water Stone on Shellder
+92|Gastly|1|Ghost,Poison|Gastly -> Lv. 25 -> Haunter -> Link Trade -> Gengar|R/B/Y/FR/LG/HG/SS: Pokemon Tower, Sprout Tower; D/P/Pt: Old Chateau; S/M/US/UM: Hau'oli Cemetery, Memorial Hill
+93|Haunter|1|Ghost,Poison|Gastly -> Lv. 25 -> Haunter -> Link Trade -> Gengar|D/P/Pt: Turnback Cave; X/Y: Route 14, Frost Cavern; S/M/US/UM: Thrifty Megamart
+94|Gengar|1|Ghost,Poison|Gastly -> Lv. 25 -> Haunter -> Link Trade -> Gengar|D/P/Pt: Old Chateau (w/ GBA cart); S/M/US/UM: Thrifty Megamart (Rare SOS); All Gen 1–7: Link Trade Haunter
+95|Onix|1|Rock,Ground|Onix -> Trade w/ Metal Coat -> Steelix|FR/LG/HG/SS: Rock Tunnel, Union Cave; D/P/Pt: Oreburgh Mine, Iron Island; B/W/B2/W2: Relic Passage; X/Y: Glittering Cave; OR/AS: Mirage Cave; US/UM: Ten Carat Hill (Tuesday Island Scan)
+96|Drowzee|1|Psychic|Drowzee -> Lv. 26 -> Hypno|FR/LG/HG/SS: Route 11, Route 34; D/P/Pt: Route 215; X/Y: Friend Safari; S/M/US/UM: Route 2
+97|Hypno|1|Psychic|Drowzee -> Lv. 26 -> Hypno|FR/LG: Berry Forest; B/W: Dreamyard; S/M/US/UM: Poni Plains
+98|Krabby|1|Water|Krabby -> Lv. 28 -> Kingler|FR/LG/HG/SS: Olivine City, Whirl Islands; D/P/Pt: Route 226; B/W/B2/W2: Route 4; X/Y: Friend Safari; OR/AS: Mirage Island
+99|Kingler|1|Water|Krabby -> Lv. 28 -> Kingler|HG/SS: Whirl Islands; B/W/B2/W2: Route 13; X/Y: Friend Safari
+100|Voltorb|1|Electric|Voltorb -> Lv. 30 -> Electrode|FR/LG: Power Plant; HG/SS: Team Rocket HQ; D/P/Pt: Route 218; X/Y: Lost Hotel; OR/AS: New Mauville
+101|Electrode|1|Electric|Voltorb -> Lv. 30 -> Electrode|FR/LG: Cerulean Cave; HG/SS: Team Rocket HQ; X/Y: Lost Hotel, Friend Safari; OR/AS: Team Aqua/Magma Hideout
+102|Exeggcute|1|Grass,Psychic|Exeggcute -> Leaf Stone -> Exeggutor (Alolan in Alola)|FR/LG: Safari Zone; HG/SS: Headbutt trees; X/Y: Route 12; S/M/US/UM: Exeggutor Island, Poni Wilds
+103|Exeggutor|1|Grass,Psychic|Exeggcute -> Leaf Stone -> Exeggutor (Alolan in Alola)|All Gen 1–7: Use Leaf Stone on Exeggcute (Evolves into Alolan Exeggutor in S/M/USUM; Ultra Space Wilds for Kantonian)
+104|Cubone|1|Ground|Cubone -> Lv. 28 -> Marowak (Alolan: Lv. 28 at Night)|FR/LG/HG/SS: Rock Tunnel; D/P/Pt: Route 203; X/Y: Glittering Cave; S/M/US/UM: Wela Volcano Park
+105|Marowak|1|Ground|Cubone -> Lv. 28 -> Marowak (Alolan: Lv. 28 at Night)|FR/LG: Victory Road; HG/SS: Rock Tunnel; X/Y: Friend Safari; S/M/US/UM: Evolves into Alolan Marowak at Night
+106|Hitmonlee|1|Fighting|Tyrogue -> Lv. 20 (Attack > Defense) -> Hitmonlee|FR/LG: Saffron Dojo (Choice); Gen 2–7: Evolve Tyrogue at Lv. 20 with Attack > Defense
+107|Hitmonchan|1|Fighting|Tyrogue -> Lv. 20 (Defense > Attack) -> Hitmonchan|FR/LG: Saffron Dojo (Choice); Gen 2–7: Evolve Tyrogue at Lv. 20 with Defense > Attack
+108|Lickitung|1|Normal|Lickitung -> Level up knowing Rollout -> Lickilicky|FR/LG: Fuchsia City (Trade); HG/SS: Route 44; D/P/Pt: Lake Valor; B/W/B2/W2: Challenger's Cave; X/Y: Victory Road; US/UM: Poni Gauntlet (SOS)
+109|Koffing|1|Poison|Koffing -> Lv. 35 -> Weezing|FR/LG/HG/SS: Pokemon Mansion, Burned Tower; B2/W2: Virbank Complex; OR/AS: Fiery Path
+110|Weezing|1|Poison|Koffing -> Lv. 35 -> Weezing|FR/LG/HG/SS: Pokemon Mansion; B2/W2: P2 Laboratory; OR/AS: Evolve Koffing at Lv. 35
+111|Rhyhorn|1|Ground,Rock|Rhyhorn -> Lv. 42 -> Rhydon -> Trade w/ Protector -> Rhyperior|FR/LG/HG/SS: Safari Zone, Victory Road; D/P/Pt: Route 227; X/Y: Route 9, Glittering Cave; OR/AS: Safari Zone; S/M: Blush Mountain (Tuesday Island Scan)
+112|Rhydon|1|Ground,Rock|Rhyhorn -> Lv. 42 -> Rhydon -> Trade w/ Protector -> Rhyperior|D/P/Pt: Route 227, Stark Mountain; B/W/B2/W2: Route 15; X/Y: Friend Safari
+113|Chansey|1|Normal|Happiny -> Level up holding Oval Stone (Day) -> Chansey -> High Friendship -> Blissey|FR/LG/HG/SS: Safari Zone, Route 13–15; D/P/Pt: Route 209/210; X/Y: Friend Safari; S/M/US/UM: Poni Plains, Route 12 (SOS)
+114|Tangela|1|Grass|Tangela -> Level up knowing Ancient Power -> Tangrowth|FR/LG/HG/SS: Route 21, Mt. Silver; B/W/B2/W2: Giant Chasm; X/Y: Friend Safari; OR/AS: Mirage Forest
+115|Kangaskhan|1|Normal|No evolution|FR/LG/HG/SS: Safari Zone, Rock Tunnel; B/W: Route 15; X/Y: Glittering Cave; S/M/US/UM: Wela Volcano Park (SOS)
+116|Horsea|1|Water|Horsea -> Lv. 32 -> Seadra -> Trade w/ Dragon Scale -> Kingdra|FR/LG/HG/SS: Whirl Islands; D/P/Pt: Route 226; B/W/B2/W2: Route 17/18; X/Y: Cyllage City; OR/AS: Route 130–134; S/M: Kala'e Bay (Wednesday Island Scan)
+117|Seadra|1|Water|Horsea -> Lv. 32 -> Seadra -> Trade w/ Dragon Scale -> Kingdra|B/W/B2/W2: Route 17/18; X/Y: Ambrette Town (Super Rod); OR/AS: Evolve Horsea at Lv. 32
+118|Goldeen|1|Water|Goldeen -> Lv. 33 -> Seaking|FR/LG/HG/SS: Mt. Mortar; D/P/Pt: Lake Verity; B/W/B2/W2: Route 3; X/Y: Route 3, Route 22; OR/AS: Safari Zone; S/M/US/UM: Brooklet Hill, Malie Garden
+119|Seaking|1|Water|Goldeen -> Lv. 33 -> Seaking|D/P/Pt: Resort Area; B/W/B2/W2: Route 14; X/Y: Route 22 (Super Rod); S/M/US/UM: Brooklet Hill (SOS)
+120|Staryu|1|Water|Staryu -> Water Stone -> Starmie|LG/HG/SS: Olivine City; B/W/B2/W2: Route 13, Undella Bay; X: Route 8; OR/AS: Lilycove City; S/M/US/UM: Route 7, Hano Beach
+121|Starmie|1|Water,Psychic|Staryu -> Water Stone -> Starmie|B/W/B2/W2: Route 13 (Rippling Water); S/M/US/UM: Hano Beach (SOS), or use Water Stone on Staryu
+122|Mr. Mime|1|Psychic,Fairy|Mime Jr. -> Level up knowing Mimic -> Mr. Mime|FR/LG: Route 2 (Trade); HG/SS: Safari Zone; D/P: Route 218; X/Y: Reflection Cave; US/UM: Hau'oli City (SOS from Mime Jr.)
+123|Scyther|1|Bug,Flying|Scyther -> Trade w/ Metal Coat -> Scizor|FR/HG/SS: Safari Zone, Bug Catching Contest; Pt: Route 210; X/Y: Route 21; S/M/US/UM: Poni Plains
+124|Jynx|1|Ice,Psychic|Smoochum -> Lv. 30 -> Jynx|FR/LG: Cerulean Trade; HG/SS: Ice Path; X/Y: Frost Cavern; US/UM: Seaward Cave (SOS from Smoochum)
+125|Electabuzz|1|Electric|Elekid -> Lv. 30 -> Electabuzz -> Trade w/ Electirizer -> Electivire|FR/HG/SS: Power Plant, Route 10; Pt: Route 222; B2/W2: Virbank Complex (Evolve Elekid); X/Y: Friend Safari; S/M/US/UM: Mount Hokulani (SOS from Elekid)
+126|Magmar|1|Fire|Magby -> Lv. 30 -> Magmar -> Trade w/ Magmarizer -> Magmortar|LG/HG/SS: Mt. Ember, Burned Tower; Pt: Fuego Ironworks; X/Y: Friend Safari; S/M/US/UM: Wela Volcano Park (SOS from Magby)
+127|Pinsir|1|Bug|No evolution|LG/HG/SS: Safari Zone, Bug Contest; B/W: Lostlorn Forest; X/Y: Route 12; OR/AS: Safari Zone; S/M/US/UM: Lush Jungle, Poni Grove
+128|Tauros|1|Normal|No evolution|FR/LG/HG/SS: Safari Zone, Route 38; D/P/Pt: Route 209/210 (Pokeradar); X/Y: Route 12; S/M/US/UM: Paniola Ranch, Poni Plains
+129|Magikarp|1|Water|Magikarp -> Lv. 20 -> Gyarados|All Gen 1–7: Fishing with Old/Good Rod across virtually all regions including Alola (Route 7, Brooklet Hill)
+130|Gyarados|1|Water,Flying|Magikarp -> Lv. 20 -> Gyarados|All Gen 1–7: Lake of Rage (G/S/C/HG/SS), Super Rod in most regions, or evolve Magikarp at Lv. 20
+131|Lapras|1|Water,Ice|No evolution|FR/LG/HG/SS: Silph Co., Union Cave; D/P/Pt: Victory Road; B/W/B2/W2: Village Bridge; X/Y: Route 12 (Gift); S/M/US/UM: Poni Wilds (Surf)
+132|Ditto|1|Normal|No evolution (Breeds with almost any species)|FR/LG/HG/SS: Route 34, Cerulean Cave; B/W/B2/W2: Giant Chasm; X/Y: Pokemon Village; OR/AS: Mirage Cave/Island; S/M/US/UM: Mount Hokulani, Konikoni City (USUM)
+133|Eevee|1|Normal|Eevee -> Stones (Vaporeon/Jolteon/Flareon); Friendship Day/Night (Espeon/Umbreon); Moss/Ice Rock (Leafeon/Glaceon); Fairy Move + Affection (Sylveon)|FR/LG/HG/SS: Celadon/Goldenrod Gift; D/P/Pt: Hearthome Gift, Trophy Garden; B2/W2: Castelia Park; X/Y: Route 10; S/M/US/UM: Route 4, Route 6
+134|Vaporeon|1|Water|Eevee -> Water Stone -> Vaporeon|All Gen 1–7: Use Water Stone on Eevee; S/M/US/UM: Route 4 (Rare SOS)
+135|Jolteon|1|Electric|Eevee -> Thunder Stone -> Jolteon|All Gen 1–7: Use Thunder Stone on Eevee; S/M/US/UM: Route 4 (Rare SOS)
+136|Flareon|1|Fire|Eevee -> Fire Stone -> Flareon|All Gen 1–7: Use Fire Stone on Eevee; S/M/US/UM: Route 4 (Rare SOS)
+137|Porygon|1|Normal|Porygon -> Trade w/ Up-Grade -> Porygon2 -> Trade w/ Dubious Disc -> Porygon-Z|FR/LG/HG/SS: Game Corner; Pt: Veilstone Gift; D/P: Trophy Garden; OR/AS: Mirage Island; S/M/US/UM: Aether House (Route 15 Gift)
+138|Omanyte|1|Rock,Water|Omanyte -> Lv. 40 -> Omastar|FR/LG/HG/SS/D/P/Pt/B/W/B2/W2/X/Y/OR/AS: Revive Helix Fossil; US: Konikoni City (Buy Helix Fossil)
+139|Omastar|1|Rock,Water|Omanyte -> Lv. 40 -> Omastar|All Gen 1–7: Evolve Omanyte at Lv. 40
+140|Kabuto|1|Rock,Water|Kabuto -> Lv. 40 -> Kabutops|FR/LG/HG/SS/D/P/Pt/B/W/B2/W2/X/Y/OR/AS: Revive Dome Fossil; UM: Konikoni City (Buy Dome Fossil)
+141|Kabutops|1|Rock,Water|Kabuto -> Lv. 40 -> Kabutops|All Gen 1–7: Evolve Kabuto at Lv. 40
+142|Aerodactyl|1|Rock,Flying|No evolution|FR/LG/HG/SS/D/P/Pt/B/W/B2/W2/X/Y/OR/AS: Revive Old Amber; S/M/US/UM: Seafolk Village (Steelix Boat Gift)
+143|Snorlax|1|Normal|Munchlax -> High Friendship -> Snorlax|FR/LG/HG/SS: Route 12, Vermilion City; X/Y: Route 7; S/M/US/UM: Route 1 (SOS from Munchlax)
+144|Articuno|1|Ice,Flying|Legendary (No evolution)|FR/LG/HG/SS: Seafoam Islands; Pt: Roaming Sinnoh; X/Y: Sea Spirit's Den (If starter was Chespin); US/UM: Ultra Space Wilds (Blue Wormhole)
+145|Zapdos|1|Electric,Flying|Legendary (No evolution)|FR/LG/HG/SS: Power Plant; Pt: Roaming Sinnoh; X/Y: Sea Spirit's Den (If starter was Fennekin); US/UM: Ultra Space Wilds (Blue Wormhole)
+146|Moltres|1|Fire,Flying|Legendary (No evolution)|FR/LG: Mt. Ember; HG/SS: Mt. Silver; Pt: Roaming Sinnoh; X/Y: Sea Spirit's Den (If starter was Froakie); US/UM: Ultra Space Wilds (Blue Wormhole)
+147|Dratini|1|Dragon|Dratini -> Lv. 30 -> Dragonair -> Lv. 55 -> Dragonite|FR/LG/HG/SS: Safari Zone, Dragon's Den; D/P/Pt: Mt. Coronet; B/W/B2/W2: Dragonspiral Tower; X/Y: Route 21; S/M/US/UM: Poni Gauntlet, Vast Poni Canyon
+148|Dragonair|1|Dragon|Dratini -> Lv. 30 -> Dragonair -> Lv. 55 -> Dragonite|B/W/B2/W2: Dragonspiral Tower; X/Y: Route 21, Friend Safari; S/M/US/UM: Poni Gauntlet (SOS)
+149|Dragonite|1|Dragon,Flying|Dratini -> Lv. 30 -> Dragonair -> Lv. 55 -> Dragonite|B/W/B2/W2: Dragonspiral Tower (Rippling Water); S/M/US/UM: Poni Gauntlet (Rare SOS), or evolve Dragonair at Lv. 55
+150|Mewtwo|1|Psychic|Legendary (No evolution)|FR/LG/HG/SS: Cerulean Cave; X/Y: Unknown Dungeon (Pokemon Village); US/UM: Ultra Space Wilds (Green Wormhole)
+151|Mew|1|Psychic|Mythical (No evolution)|Emerald: Faraway Island (Event); Event distribution (Gen 4–7 Mythical Events)
+152|Chikorita|2|Grass|Chikorita -> Lv. 16 -> Bayleef -> Lv. 32 -> Meganium|G/S/C/HG/SS: New Bark Town (Starter); Emerald: Birch Gift; OR/AS: Route 101 (Birch Post-Game); S/M: Melemele Island (Friday Island Scan)
+153|Bayleef|2|Grass|Chikorita -> Lv. 16 -> Bayleef -> Lv. 32 -> Meganium|All Gen 2–7: Evolve Chikorita at Lv. 16
+154|Meganium|2|Grass|Chikorita -> Lv. 16 -> Bayleef -> Lv. 32 -> Meganium|All Gen 2–7: Evolve Bayleef at Lv. 32
+155|Cyndaquil|2|Fire|Cyndaquil -> Lv. 14 -> Quilava -> Lv. 36 -> Typhlosion|G/S/C/HG/SS: New Bark Town (Starter); Emerald: Birch Gift; OR/AS: Route 101 (Birch Post-Game); S/M: Route 3 (Sunday Island Scan)
+156|Quilava|2|Fire|Cyndaquil -> Lv. 14 -> Quilava -> Lv. 36 -> Typhlosion|All Gen 2–7: Evolve Cyndaquil at Lv. 14
+157|Typhlosion|2|Fire|Cyndaquil -> Lv. 14 -> Quilava -> Lv. 36 -> Typhlosion|All Gen 2–7: Evolve Quilava at Lv. 36
+158|Totodile|2|Water|Totodile -> Lv. 18 -> Croconaw -> Lv. 30 -> Feraligatr|G/S/C/HG/SS: New Bark Town (Starter); Emerald: Birch Gift; OR/AS: Route 101 (Birch Post-Game); S/M: Seaward Cave (Monday Island Scan)
+159|Croconaw|2|Water|Totodile -> Lv. 18 -> Croconaw -> Lv. 30 -> Feraligatr|All Gen 2–7: Evolve Totodile at Lv. 18
+160|Feraligatr|2|Water|Totodile -> Lv. 18 -> Croconaw -> Lv. 30 -> Feraligatr|All Gen 2–7: Evolve Croconaw at Lv. 30
+161|Sentret|2|Normal|Sentret -> Lv. 15 -> Furret|G/S/C/HG/SS: Route 29, Route 1; D/P/Pt: Route 202; X/Y: Route 6
+162|Furret|2|Normal|Sentret -> Lv. 15 -> Furret|G/S/C/HG/SS: Route 1; B/W: Route 7; X/Y: Evolve Sentret at Lv. 15
+163|Hoothoot|2|Normal,Flying|Hoothoot -> Lv. 20 -> Noctowl|G/S/C/HG/SS: Route 29–37 (Night); D/P/Pt: Great Marsh; X/Y: Route 20 (Evolve/Breed); US/UM: Lush Jungle (Night)
+164|Noctowl|2|Normal,Flying|Hoothoot -> Lv. 20 -> Noctowl|G/S/C/HG/SS: Route 8 (Night); D/P/Pt: Route 210/211; X/Y: Route 20, Pokemon Village; US/UM: Lush Jungle (Night SOS)
+165|Ledyba|2|Bug,Flying|Ledyba -> Lv. 18 -> Ledian|Silver/SS: Route 30/31 (Morning); X/Y: Route 4; S/M/US/UM: Route 1 (Daytime)
+166|Ledian|2|Bug,Flying|Ledyba -> Lv. 18 -> Ledian|B/W: Dreamyard; X/Y: Friend Safari; S/M/US/UM: Malie Garden, Route 11 (Daytime)
+167|Spinarak|2|Bug,Poison|Spinarak -> Lv. 22 -> Ariados|Gold/HG: Route 30/31 (Night); B2/W2: Pinwheel Forest (Breed); X/Y: Route 4 (Friend Safari); S/M/US/UM: Route 1 (Night)
+168|Ariados|2|Bug,Poison|Spinarak -> Lv. 22 -> Ariados|Gold/HG: Route 37 (Night); X/Y: Victory Road; S/M/US/UM: Malie Garden, Mount Hokulani (Night)
+169|Crobat|2|Poison,Flying|Zubat -> Lv. 22 -> Golbat -> High Friendship -> Crobat|All Gen 2–7: Level up Golbat with High Friendship; S/M/US/UM: Resolution Cave (Rare SOS)
+170|Chinchou|2|Water,Electric|Chinchou -> Lv. 27 -> Lanturn|G/S/C/HG/SS: Olivine City; B/W: Route 18; X/Y: Route 8, Azure Bay; OR/AS: Underwater Routes; S/M/US/UM: Route 8, Akala Outskirts (Fishing)
+171|Lanturn|2|Water,Electric|Chinchou -> Lv. 27 -> Lanturn|B/W: Route 18; X/Y: Route 12 (Super Rod); S/M/US/UM: Route 8, Akala Outskirts (SOS)
+172|Pichu|2|Electric|Pichu -> High Friendship -> Pikachu -> Thunder Stone -> Raichu|D/P/Pt: Trophy Garden; X/Y: Breed Pikachu; S/M/US/UM: Route 1, Hau'oli City
+173|Cleffa|2|Fairy|Cleffa -> High Friendship -> Clefairy -> Moon Stone -> Clefable|D/P/Pt: Mt. Coronet, Trophy Garden; B/W: Breed Clefairy; S/M/US/UM: Mount Hokulani (Night)
+174|Igglybuff|2|Normal,Fairy|Igglybuff -> High Friendship -> Jigglypuff -> Moon Stone -> Wigglytuff|D/P/Pt: Trophy Garden; B/W: Breed Jigglypuff; S/M/US/UM: Route 4, Route 6
+175|Togepi|2|Fairy|Togepi -> High Friendship -> Togetic -> Shiny Stone -> Togekiss|G/S/C/HG/SS: Violet City (Mystery Egg); Pt: Cynthia Gift (Eterna City); X/Y: Friend Safari; S/M: Nula'ula Meadow (Tuesday Island Scan)
+176|Togetic|2|Fairy,Flying|Togepi -> High Friendship -> Togetic -> Shiny Stone -> Togekiss|All Gen 2–7: Level up Togepi with High Friendship
+177|Natu|2|Psychic,Flying|Natu -> Lv. 25 -> Xatu|G/S/C/HG/SS: Ruins of Alph; D/P/Pt: Route 224; OR/AS: Safari Zone; US/UM: Akala Outskirts
+178|Xatu|2|Psychic,Flying|Natu -> Lv. 25 -> Xatu|X/Y: Friend Safari; OR/AS: Safari Zone; US/UM: Akala Outskirts (SOS)
+179|Mareep|2|Electric|Mareep -> Lv. 15 -> Flaaffy -> Lv. 30 -> Ampharos|G/S/HG/SS: Route 32, 42; D/P/Pt: Valley Windworks (Pokeradar); B2/W2: Floccesy Ranch; X/Y: Route 12 (Horde); US/UM: Paniola Ranch
+180|Flaaffy|2|Electric|Mareep -> Lv. 15 -> Flaaffy -> Lv. 30 -> Ampharos|HG/SS: Route 42/43; Pt: Route 222; B2/W2: Route 23; US/UM: Paniola Ranch (SOS)
+181|Ampharos|2|Electric|Mareep -> Lv. 15 -> Flaaffy -> Lv. 30 -> Ampharos|All Gen 2–7: Evolve Flaaffy at Lv. 30
+182|Bellossom|2|Grass|Oddish -> Lv. 21 -> Gloom -> Sun Stone -> Bellossom|All Gen 2–7: Use Sun Stone on Gloom
+183|Marill|2|Water,Fairy|Azurill (Sea Incense) -> High Friendship -> Marill -> Lv. 18 -> Azumarill|HG/SS: Mt. Mortar; D/P/Pt: Great Marsh; B2/W2: Route 6, 11; X/Y: Route 3; OR/AS: Route 104, 117; S/M: Brooklet Hill (Saturday Island Scan)
+184|Azumarill|2|Water,Fairy|Azurill -> High Friendship -> Marill -> Lv. 18 -> Azumarill|B2/W2: Route 11, Route 22; X/Y: Friend Safari; OR/AS: Evolve Marill at Lv. 18
+185|Sudowoodo|2|Rock|Bonsly -> Level up knowing Mimic -> Sudowoodo|G/S/C/HG/SS: Route 36; D/P: Route 214; X/Y: Route 20 (Horde); S/M/US/UM: Route 1, Route 5 (SOS from Bonsly)
+186|Politoed|2|Water|Poliwag -> Lv. 25 -> Poliwhirl -> Trade w/ King's Rock -> Politoed|All Gen 2–7: Link Trade Poliwhirl holding King's Rock; S/M/US/UM: Malie Garden (Rare Rain SOS)
+187|Hoppip|2|Grass,Flying|Hoppip -> Lv. 18 -> Skiploom -> Lv. 27 -> Jumpluff|G/S/C/HG/SS: Route 32/33; D/P/Pt: Route 205; X/Y: Route 7 (Horde)
+188|Skiploom|2|Grass,Flying|Hoppip -> Lv. 18 -> Skiploom -> Lv. 27 -> Jumpluff|D/P/Pt: Route 205, 206; X/Y: Route 7 (Evolve Hoppip)
+189|Jumpluff|2|Grass,Flying|Hoppip -> Lv. 18 -> Skiploom -> Lv. 27 -> Jumpluff|All Gen 2–7: Evolve Skiploom at Lv. 27
+190|Aipom|2|Normal|Aipom -> Level up knowing Double Hit -> Ambipom|G/S/C/HG/SS: Headbutt trees; D/P/Pt: Honey Trees; X/Y: Friend Safari; OR/AS: Mirage Forest; US/UM: Poni Grove (Rare)
+191|Sunkern|2|Grass|Sunkern -> Sun Stone -> Sunflora|G/S/C/HG/SS: National Park; D/P/Pt: Route 204; B/W/B2/W2: Route 12; X/Y: Friend Safari; OR/AS: Mirage Forest
+192|Sunflora|2|Grass|Sunkern -> Sun Stone -> Sunflora|B/W/B2/W2: Route 12; All Gen 2–7: Use Sun Stone on Sunkern
+193|Yanma|2|Bug,Flying|Yanma -> Level up knowing Ancient Power -> Yanmega|G/S/C/HG/SS: Route 35; D/P/Pt: Great Marsh; B/W: Route 14; X/Y: Route 10 (Horde); US/UM: Ultra Space Wilds (Yellow Wormhole - Yanmega, breed)
+194|Wooper|2|Water,Ground|Wooper -> Lv. 20 -> Quagsire|G/S/C/HG/SS: Route 32; D/P/Pt: Great Marsh, Route 212; X/Y: Route 14 (Friend Safari)
+195|Quagsire|2|Water,Ground|Wooper -> Lv. 20 -> Quagsire|D/P/Pt: Route 212, Great Marsh; X/Y: Route 14, 19; US/UM: Ultra Space Wilds (Blue Wormhole)
+196|Espeon|2|Psychic|Eevee -> High Friendship (Daytime) -> Espeon|All Gen 2–7: Level up Eevee with High Friendship during Daytime; S/M/US/UM: Route 4/6 (Rare Day SOS)
+197|Umbreon|2|Dark|Eevee -> High Friendship (Nighttime) -> Umbreon|All Gen 2–7: Level up Eevee with High Friendship during Nighttime; S/M/US/UM: Route 4/6 (Rare Night SOS)
+198|Murkrow|2|Dark,Flying|Murkrow -> Dusk Stone -> Honchkrow|G/S/C/HG/SS: Route 7, Safari Zone; D: Eterna Forest; X/Y: Route 15 (Horde); OR/AS: Mirage Forest; S/M/US/UM: Hau'oli Cemetery, Vast Poni Canyon
+199|Slowking|2|Water,Psychic|Slowpoke -> Trade w/ King's Rock -> Slowking|All Gen 2–7: Link Trade Slowpoke holding King's Rock; S/M/US/UM: Kala'e Bay (Rare SOS)
+200|Misdreavus|2|Ghost|Misdreavus -> Dusk Stone -> Mismagius|G/S/C/HG/SS: Mt. Silver, Safari Zone; P: Eterna Forest; B/W: Abundant Shrine; OR/AS: Mirage Cave; S/M/US/UM: Hau'oli Cemetery (Night)
+201|Unown|2|Psychic|No evolution|G/S/C/HG/SS: Ruins of Alph; D/P/Pt: Solaceon Ruins; OR/AS: Mirage Cave
+202|Wobbuffet|2|Psychic|Wynaut -> Lv. 15 -> Wobbuffet|G/S/C/HG/SS: Dark Cave; D/P/Pt: Lake Verity; X/Y: Reflection Cave; OR/AS: Safari Zone
+203|Girafarig|2|Normal,Psychic|No evolution|G/S/C/HG/SS: Route 43; D/P/Pt: Valor Lakefront; X/Y: Friend Safari; OR/AS: Safari Zone
+204|Pineco|2|Bug|Pineco -> Lv. 31 -> Forretress|G/S/C/HG/SS: Headbutt trees; D/P/Pt: Route 203 (w/ Emerald); B2/W2: Route 16 (Swarm); OR/AS: Mirage Forest; US/UM: Route 10
+205|Forretress|2|Bug,Steel|Pineco -> Lv. 31 -> Forretress|X/Y: Friend Safari; OR/AS: Mirage Forest; US/UM: Evolve Pineco at Lv. 31
+206|Dunsparce|2|Normal|No evolution|G/S/C/HG/SS: Dark Cave; D/P/Pt: Route 208; B/W/B2/W2: Route 1, 6, 12; X/Y: Route 3, 22; US/UM: Route 2
+207|Gligar|2|Ground,Flying|Gligar -> Level up holding Razor Fang (Night) -> Gliscor|Gold/HG/Pt: Route 45, Route 206; B/W/B2/W2: Route 11, 15, 23; X/Y: Route 19 (Horde)
+208|Steelix|2|Steel,Ground|Onix -> Trade w/ Metal Coat -> Steelix|D/P/Pt: Iron Island, Victory Road; B/W: Relic Castle; X/Y: Cyllage Trade; All Gen 2–7: Link Trade Onix w/ Metal Coat
+209|Snubbull|2|Fairy|Snubbull -> Lv. 23 -> Granbull|G/S/C/HG/SS: Route 38; D/P/Pt: Route 209; X/Y: Route 10; S/M/US/UM: Poni Wilds (USUM), Malie City (Breed Granbull)
+210|Granbull|2|Fairy|Snubbull -> Lv. 23 -> Granbull|X/Y: Friend Safari; S/M/US/UM: Poni Wilds, Poni Gauntlet
+211|Qwilfish|2|Water,Poison|No evolution|G/S/C/HG/SS: Route 32; B/W/B2/W2: Route 17/18; X/Y: Route 8 (Super Rod)
+212|Scizor|2|Bug,Steel|Scyther -> Trade w/ Metal Coat -> Scizor|All Gen 2–7: Link Trade Scyther holding Metal Coat
+213|Shuckle|2|Bug,Rock|No evolution|G/S/C/HG/SS: Cianwood City; B/W/B2/W2: Seaside Cave; X/Y: Terminus Cave (Rock Smash)
+214|Heracross|2|Bug,Fighting|No evolution|G/S/C/HG/SS: Headbutt trees; D/P/Pt: Honey Trees; B/W/B2/W2: Route 12; Y: Route 12; OR/AS: Safari Zone; US/UM: Poni Grove
+215|Sneasel|2|Dark,Ice|Sneasel -> Level up holding Razor Claw (Night) -> Weavile|G/S/C/HG/SS: Mt. Silver; D/P/Pt: Route 216, Snowpoint Temple; B/W/B2/W2: Giant Chasm; X/Y: Route 17; S/M/US/UM: Mount Lanakila
+216|Teddiursa|2|Normal|Teddiursa -> Lv. 30 -> Ursaring|HG/SS: Mt. Silver; Pt: Route 211; X/Y: Friend Safari
+217|Ursaring|2|Normal|Teddiursa -> Lv. 30 -> Ursaring|HG/SS: Mt. Silver; Pt: Lake Acuity; X/Y: Route 21, Victory Road
+218|Slugma|2|Fire|Slugma -> Lv. 38 -> Magcargo|HG/SS: Route 16; D/P/Pt: Stark Mountain; X/Y: Friend Safari; OR/AS: Fiery Path
+219|Magcargo|2|Fire,Rock|Slugma -> Lv. 38 -> Magcargo|D/P/Pt: Stark Mountain; X/Y: Friend Safari; US/UM: Ultra Space Wilds (Red Wormhole)
+220|Swinub|2|Ice,Ground|Swinub -> Lv. 33 -> Piloswine -> Level up knowing Ancient Power -> Mamoswine|G/S/C/HG/SS: Ice Path; D/P/Pt: Route 217; B/W/B2/W2: Giant Chasm; X/Y: Frost Cavern; S/M: Tapu Village (Monday Island Scan)
+221|Piloswine|2|Ice,Ground|Swinub -> Lv. 33 -> Piloswine -> Level up knowing Ancient Power -> Mamoswine|B/W/B2/W2: Giant Chasm; X/Y: Frost Cavern
+222|Corsola|2|Water,Rock|No evolution|G/S/C/HG/SS: Olivine City; D/P/Pt: Route 230; B/W/B2/W2: Route 13; X/Y: Route 12; OR/AS: Route 128; S/M/US/UM: Melemele Sea, Route 9
+223|Remoraid|2|Water|Remoraid -> Lv. 25 -> Octillery|G/S/HG/SS: Route 44; D/P/Pt: Route 212–223; B/W/B2/W2: Undella Bay; X/Y: Route 12; OR/AS: Battle Resort; S/M/US/UM: Kala'e Bay (USUM), Route 8 (Fishing)
+224|Octillery|2|Water|Remoraid -> Lv. 25 -> Octillery|X/Y: Azure Bay, Friend Safari; S/M/US/UM: Route 8 (SOS)
+225|Delibird|2|Ice,Flying|No evolution|Silver/SS: Ice Path; D/P/Pt: Route 216 (Swarm); B/W/B2/W2: Giant Chasm; X/Y: Route 17; S/M/US/UM: Route 3, Seaward Cave
+226|Mantine|2|Water,Flying|Mantyke -> Level up with Remoraid in party -> Mantine|Gold/HG: Route 41; B/W/B2/W2: Undella Bay; OR/AS: Mirage Island; US/UM: Mantine Surf / Evolve Mantyke
+227|Skarmory|2|Steel,Flying|No evolution|Silver/SS: Route 45; D/P/Pt: Route 227; B2/W2: Reversal Mountain; X/Y: Victory Road; OR/AS: Route 113; S/M/US/UM: Route 10, Mount Hokulani
+228|Houndour|2|Dark,Fire|Houndour -> Lv. 24 -> Houndoom|G/S/C/HG/SS: Route 7; Pt: Valor Lakefront; X: Route 10; US: Route 12, Blush Mountain
+229|Houndoom|2|Dark,Fire|Houndour -> Lv. 24 -> Houndoom|D/P: Route 214/215; US: Evolve Houndour at Lv. 24
+230|Kingdra|2|Water,Dragon|Horsea -> Lv. 32 -> Seadra -> Trade w/ Dragon Scale -> Kingdra|All Gen 2–7: Link Trade Seadra holding Dragon Scale
+231|Phanpy|2|Ground|Phanpy -> Lv. 25 -> Donphan|Silver/HG: Route 45; D/P/Pt: Route 207 (Swarm); X/Y: Friend Safari; OR/AS: Safari Zone
+232|Donphan|2|Ground|Phanpy -> Lv. 25 -> Donphan|Silver/HG: Mt. Silver; OR/AS: Safari Zone
+233|Porygon2|2|Normal|Porygon -> Trade w/ Up-Grade -> Porygon2 -> Trade w/ Dubious Disc -> Porygon-Z|All Gen 2–7: Link Trade Porygon holding Up-Grade
+234|Stantler|2|Normal|No evolution|G/S/C/HG/SS: Route 36/37; D/P/Pt: Route 207 (Pokeradar); OR/AS: Mirage Mountain
+235|Smeargle|2|Normal|No evolution|G/S/C/HG/SS: Ruins of Alph; D/P/Pt: Route 212 (Pokeradar); B/W: Route 5 (Swarm); X/Y: Route 7; S/M/US/UM: Route 2
+236|Tyrogue|2|Fighting|Tyrogue -> Lv. 20 (Atk>Def: Hitmonlee / Def>Atk: Hitmonchan / Atk=Def: Hitmontop)|G/S/C/HG/SS: Mt. Mortar; D/P/Pt: Route 208/211 (Pokeradar); X/Y: Friend Safari; OR/AS: Jagged Pass (DexNav)
+237|Hitmontop|2|Fighting|Tyrogue -> Lv. 20 (Attack == Defense) -> Hitmontop|All Gen 2–7: Evolve Tyrogue at Lv. 20 with Attack equal to Defense
+238|Smoochum|2|Ice,Psychic|Smoochum -> Lv. 30 -> Jynx|D/P/Pt: Lake Acuity; X/Y: Breed Jynx; US/UM: Seaward Cave
+239|Elekid|2|Electric|Elekid -> Lv. 30 -> Electabuzz -> Trade w/ Electirizer -> Electivire|Pt: Valley Windworks (w/ FireRed); B2: Virbank Complex; OR/AS: Mirage Mountain; S/M/US/UM: Route 12, Blush Mountain
+240|Magby|2|Fire|Magby -> Lv. 30 -> Magmar -> Trade w/ Magmarizer -> Magmortar|Pt: Stark Mountain (w/ LeafGreen); W2: Virbank Complex; OR/AS: Mirage Mountain; S/M/US/UM: Wela Volcano Park
+241|Miltank|2|Normal|No evolution|G/S/C/HG/SS: Route 38/39; D/P/Pt: Route 209/210; X/Y: Route 12; S/M/US/UM: Paniola Ranch
+242|Blissey|2|Normal|Happiny -> Oval Stone (Day) -> Chansey -> High Friendship -> Blissey|All Gen 2–7: Level up Chansey with High Friendship; S/M/US/UM: Poni Plains (Rare SOS)
+243|Raikou|2|Electric|Legendary (No evolution)|G/S/C/HG/SS: Roaming Johto; OR/AS: Trackless Forest; US/UM: Ultra Space Wilds (Green Wormhole)
+244|Entei|2|Fire|Legendary (No evolution)|G/S/C/HG/SS: Roaming Johto; OR/AS: Trackless Forest; US/UM: Ultra Space Wilds (Green Wormhole)
+245|Suicune|2|Water|Legendary (No evolution)|Crystal/HG/SS: Cerulean Cape / Tin Tower; OR/AS: Trackless Forest; US/UM: Ultra Space Wilds (Green Wormhole)
+246|Larvitar|2|Rock,Ground|Larvitar -> Lv. 30 -> Pupitar -> Lv. 55 -> Tyranitar|G/S/C/HG/SS: Mt. Silver, Safari Zone; D/P: Route 207 (Pokeradar); B/W/B2/W2: Route 15; Y: Terminus Cave; US/UM: Diglett's Tunnel
+247|Pupitar|2|Rock,Ground|Larvitar -> Lv. 30 -> Pupitar -> Lv. 55 -> Tyranitar|G/S/C/HG/SS: Mt. Silver; B/W/B2/W2: Route 15; X: Friend Safari; US/UM: Diglett's Tunnel (SOS)
+248|Tyranitar|2|Rock,Dark|Larvitar -> Lv. 30 -> Pupitar -> Lv. 55 -> Tyranitar|B/W/B2/W2: Route 15 (Rustling Grass); US/UM: Evolve Pupitar at Lv. 55
+249|Lugia|2|Psychic,Flying|Legendary (No evolution)|G/S/C/HG/SS: Whirl Islands; AS: Sea Mauville; UM: Ultra Space Wilds (Blue Wormhole)
+250|Ho-Oh|2|Fire,Flying|Legendary (No evolution)|G/S/C/HG/SS: Tin Tower / Bell Tower; OR: Sea Mauville; US: Ultra Space Wilds (Blue Wormhole)
+251|Celebi|2|Psychic,Grass|Mythical (No evolution)|Crystal (3DS Virtual Console): Ilex Forest (GS Ball); Event distribution (Gen 4–7)
+252|Treecko|3|Grass|Treecko -> Lv. 16 -> Grovyle -> Lv. 36 -> Sceptile|R/S/E/OR/AS: Route 101 (Starter); HG/SS: Silph Co. (Steven Gift); US/UM: Route 5 (Wednesday Island Scan)
+253|Grovyle|3|Grass|Treecko -> Lv. 16 -> Grovyle -> Lv. 36 -> Sceptile|R/S/E/OR/AS/US/UM: Evolve Treecko at Lv. 16
+254|Sceptile|3|Grass|Treecko -> Lv. 16 -> Grovyle -> Lv. 36 -> Sceptile|R/S/E/OR/AS/US/UM: Evolve Grovyle at Lv. 36
+255|Torchic|3|Fire|Torchic -> Lv. 16 -> Combusken -> Lv. 36 -> Blaziken|R/S/E/OR/AS: Route 101 (Starter); HG/SS: Silph Co. (Steven Gift); US/UM: Route 3 (Thursday Island Scan)
+256|Combusken|3|Fire,Fighting|Torchic -> Lv. 16 -> Combusken -> Lv. 36 -> Blaziken|R/S/E/OR/AS/US/UM: Evolve Torchic at Lv. 16
+257|Blaziken|3|Fire,Fighting|Torchic -> Lv. 16 -> Combusken -> Lv. 36 -> Blaziken|R/S/E/OR/AS/US/UM: Evolve Combusken at Lv. 36
+258|Mudkip|3|Water|Mudkip -> Lv. 16 -> Marshtomp -> Lv. 36 -> Swampert|R/S/E/OR/AS: Route 101 (Starter); HG/SS: Silph Co. (Steven Gift); US/UM: Route 4 (Friday Island Scan)
+259|Marshtomp|3|Water,Ground|Mudkip -> Lv. 16 -> Marshtomp -> Lv. 36 -> Swampert|R/S/E/OR/AS/US/UM: Evolve Mudkip at Lv. 16
+260|Swampert|3|Water,Ground|Mudkip -> Lv. 16 -> Marshtomp -> Lv. 36 -> Swampert|R/S/E/OR/AS/US/UM: Evolve Marshtomp at Lv. 36
+261|Poochyena|3|Dark|Poochyena -> Lv. 18 -> Mightyena|R/S/E/OR/AS: Route 101–104; D/P: Route 214 (Pokeradar); HG/SS: Route 1 (Swarm); X/Y: Friend Safari (Mightyena)
+262|Mightyena|3|Dark|Poochyena -> Lv. 18 -> Mightyena|R/S/E/OR/AS: Route 120–123; X: Route 15; X/Y: Friend Safari
+263|Zigzagoon|3|Normal|Zigzagoon -> Lv. 20 -> Linoone|R/S/E/OR/AS: Route 101–104; D/P/Pt: Route 202 (Swarm); HG/SS: Sinnoh Sound; X/Y: Route 2
+264|Linoone|3|Normal|Zigzagoon -> Lv. 20 -> Linoone|R/S/E/OR/AS: Route 118–121; X/Y: Evolve Zigzagoon at Lv. 20
+265|Wurmple|3|Bug|Wurmple -> Lv. 7 (Personality) -> Silcoon (Lv. 10 -> Beautifly) or Cascoon (Lv. 10 -> Dustox)|R/S/E/OR/AS: Petalburg Woods, Route 101–104; D/P/Pt: Eterna Forest
+266|Silcoon|3|Bug|Wurmple -> Lv. 7 -> Silcoon -> Lv. 10 -> Beautifly|R/S/E/OR/AS: Petalburg Woods; D/P/Pt: Eterna Forest
+267|Beautifly|3|Bug,Flying|Wurmple -> Lv. 7 -> Silcoon -> Lv. 10 -> Beautifly|D/P: Eterna Forest; X/Y: Friend Safari; OR/AS: Evolve Silcoon at Lv. 10
+268|Cascoon|3|Bug|Wurmple -> Lv. 7 -> Cascoon -> Lv. 10 -> Dustox|R/S/E/OR/AS: Petalburg Woods; D/P/Pt: Eterna Forest
+269|Dustox|3|Bug,Poison|Wurmple -> Lv. 7 -> Cascoon -> Lv. 10 -> Dustox|P: Eterna Forest; OR/AS: Evolve Cascoon at Lv. 10
+270|Lotad|3|Water,Grass|Lotad -> Lv. 14 -> Lombre -> Water Stone -> Ludicolo|S/E/AS: Route 102, 114; HG/SS: Safari Zone; B/W: Route 3; X/Y: Route 14 (Breed Lombre)
+271|Lombre|3|Water,Grass|Lotad -> Lv. 14 -> Lombre -> Water Stone -> Ludicolo|S/E/AS: Route 114; X/Y: Route 21; US/UM: Ultra Space Wilds (Blue Wormhole)
+272|Ludicolo|3|Water,Grass|Lotad -> Lv. 14 -> Lombre -> Water Stone -> Ludicolo|All Gen 3–7: Use Water Stone on Lombre
+273|Seedot|3|Grass|Seedot -> Lv. 14 -> Nuzleaf -> Leaf Stone -> Shiftry|R/E/OR: Route 102, 117, 120; HG/SS: Safari Zone; B/W: Pinwheel Forest (Breed)
+274|Nuzleaf|3|Grass,Dark|Seedot -> Lv. 14 -> Nuzleaf -> Leaf Stone -> Shiftry|R/E/OR: Route 114; X/Y: Friend Safari; US/UM: Ultra Space Wilds (Green Wormhole)
+275|Shiftry|3|Grass,Dark|Seedot -> Lv. 14 -> Nuzleaf -> Leaf Stone -> Shiftry|All Gen 3–7: Use Leaf Stone on Nuzleaf
+276|Taillow|3|Normal,Flying|Taillow -> Lv. 22 -> Swellow|R/S/E/OR/AS: Route 104, 115, 116; D/P/Pt: Route 213 (Pokeradar); X/Y: Route 8 (Horde)
+277|Swellow|3|Normal,Flying|Taillow -> Lv. 22 -> Swellow|R/S/E/OR/AS: Route 115; B/W: Route 13; US/UM: Ultra Space Wilds (Red Wormhole)
+278|Wingull|3|Water,Flying|Wingull -> Lv. 25 -> Pelipper|R/S/E/OR/AS: Coastal Hoenn; D/P/Pt: Route 205–223; B/W/B2/W2: Route 13; X/Y: Route 8; S/M/US/UM: Route 1, Hau'oli City
+279|Pelipper|3|Water,Flying|Wingull -> Lv. 25 -> Pelipper|R/S/E/OR/AS: Route 105–134; D/P/Pt/B/W/B2/W2: Surfing; S/M/US/UM: Poni Wilds, Route 15
+280|Ralts|3|Psychic,Fairy|Ralts -> Lv. 20 -> Kirlia -> Lv. 30 -> Gardevoir (or Dawn Stone on Male -> Gallade)|R/S/E/OR/AS: Route 102; D/P/Pt: Route 203/204; W2: White Forest; X/Y: Route 4; S/M: Route 6 (Sunday Island Scan)
+281|Kirlia|3|Psychic,Fairy|Ralts -> Lv. 20 -> Kirlia -> Lv. 30 -> Gardevoir (or Dawn Stone on Male -> Gallade)|D/P/Pt: Route 203 (Pokeradar); X/Y: Friend Safari; OR/AS: Evolve Ralts at Lv. 20
+282|Gardevoir|3|Psychic,Fairy|Ralts -> Lv. 20 -> Kirlia -> Lv. 30 -> Gardevoir|All Gen 3–7: Evolve Kirlia at Lv. 30
+283|Surskit|3|Bug,Water|Surskit -> Lv. 22 -> Masquerain|R/S/OR/AS: Route 102, 114; D/P/Pt: Lake Verity (Swarm); X/Y: Friend Safari; S/M/US/UM: Brooklet Hill (Night)
+284|Masquerain|3|Bug,Flying|Surskit -> Lv. 22 -> Masquerain|B/W: Route 11; X/Y: Friend Safari; S/M/US/UM: Malie Garden (Night)
+285|Shroomish|3|Grass|Shroomish -> Lv. 23 -> Breloom|R/S/E/OR/AS: Petalburg Woods; D/P/Pt: Great Marsh; HG/SS: Viridian Forest (Headbutt); X/Y: Friend Safari (Breloom)
+286|Breloom|3|Grass,Fighting|Shroomish -> Lv. 23 -> Breloom|X/Y: Friend Safari; R/S/E/OR/AS: Evolve Shroomish at Lv. 23
+287|Slakoth|3|Normal|Slakoth -> Lv. 18 -> Vigoroth -> Lv. 36 -> Slaking|R/S/E/OR/AS: Petalburg Woods; D/P/Pt: Eterna Forest (Swarm); B2/W2: Pinwheel Forest; S/M: Route 11 (Sunday Island Scan - Vigoroth)
+288|Vigoroth|3|Normal|Slakoth -> Lv. 18 -> Vigoroth -> Lv. 36 -> Slaking|B2/W2: Pinwheel Forest; S/M: Route 11 (Island Scan); OR/AS: Evolve Slakoth at Lv. 18
+289|Slaking|3|Normal|Slakoth -> Lv. 18 -> Vigoroth -> Lv. 36 -> Slaking|B2/W2: Pinwheel Forest; All Gen 3–7: Evolve Vigoroth at Lv. 36
+290|Nincada|3|Bug,Ground|Nincada -> Lv. 20 -> Ninjask (+ Shedinja if party has empty slot & Poke Ball)|R/S/E/OR/AS: Route 116; D/P/Pt: Eterna Forest (Pokeradar); X/Y: Route 6
+291|Ninjask|3|Bug,Flying|Nincada -> Lv. 20 -> Ninjask|X/Y: Friend Safari; All Gen 3–7: Evolve Nincada at Lv. 20
+292|Shedinja|3|Bug,Ghost|Nincada -> Lv. 20 with empty party slot & extra Poke Ball in bag -> Shedinja|All Gen 3–7: Appears in empty party slot when Nincada evolves
+293|Whismur|3|Normal|Whismur -> Lv. 20 -> Loudred -> Lv. 40 -> Exploud|R/S/E/OR/AS: Rusturf Tunnel; HG/SS: Hoenn Sound; X/Y: Connecting Cave
+294|Loudred|3|Normal|Whismur -> Lv. 20 -> Loudred -> Lv. 40 -> Exploud|R/S/E/OR/AS: Victory Road; X/Y: Friend Safari
+295|Exploud|3|Normal|Whismur -> Lv. 20 -> Loudred -> Lv. 40 -> Exploud|All Gen 3–7: Evolve Loudred at Lv. 40
+296|Makuhita|3|Fighting|Makuhita -> Lv. 24 -> Hariyama|R/S/E/OR/AS: Granite Cave; D/P/Pt: Route 225 (Swarm); HG/SS: Hoenn Sound; S/M/US/UM: Route 2
+297|Hariyama|3|Fighting|Makuhita -> Lv. 24 -> Hariyama|R/S/E/OR/AS: Victory Road; X/Y: Friend Safari; S/M/US/UM: Poni Plains
+298|Azurill|3|Normal,Fairy|Azurill -> High Friendship -> Marill -> Lv. 18 -> Azumarill|D/P/Pt: Great Marsh; B2/W2: Route 20, Floccesy Ranch; X/Y: Route 3, 22; OR/AS: Breed Marill w/ Sea Incense
+299|Nosepass|3|Rock|Nosepass -> Level up in Special Magnetic Field -> Probopass|R/S/E/OR/AS: Granite Cave; D/P/Pt: Route 206 (Swarm); X/Y: Route 10 (Horde); S/M/US/UM: Akala Outskirts
+300|Skitty|3|Normal|Skitty -> Moon Stone -> Delcatty|R/S/E/OR/AS: Route 116; D/P/Pt: Route 222 (Swarm); W2: Castelia Park; X/Y: Route 4
+301|Delcatty|3|Normal|Skitty -> Moon Stone -> Delcatty|W2: Castelia Park (Rustling Grass); All Gen 3–7: Use Moon Stone on Skitty
+302|Sableye|3|Dark,Ghost|No evolution|S/E/AS: Granite Cave; HG/SS: Route 9; B/W/B2/W2: Challenger's Cave; X/Y: Reflection Cave; S/M/US/UM: Ten Carat Hill, Vast Poni Canyon (SOS from Carbink)
+303|Mawile|3|Steel,Fairy|No evolution|R/E/OR: Granite Cave; HG/SS: Route 9; B/W: Challenger's Cave; X/Y: Glittering Cave; US/UM: Ten Carat Hill
+304|Aron|3|Steel,Rock|Aron -> Lv. 32 -> Lairon -> Lv. 42 -> Aggron|R/S/E/OR/AS: Granite Cave; D/P/Pt: Fuego Ironworks; B2/W2: Mistralton Cave; X: Terminus Cave
+305|Lairon|3|Steel,Rock|Aron -> Lv. 32 -> Lairon -> Lv. 42 -> Aggron|R/S/E/OR/AS: Victory Road; B2/W2: Victory Road; X: Terminus Cave; US/UM: Poni Grove (Evolve/Scan)
+306|Aggron|3|Steel,Rock|Aron -> Lv. 32 -> Lairon -> Lv. 42 -> Aggron|All Gen 3–7: Evolve Lairon at Lv. 42
+307|Meditite|3|Fighting,Psychic|Meditite -> Lv. 37 -> Medicham|R/S/OR/AS: Mt. Pyre; D/P/Pt: Route 208, Mt. Coronet; X/Y: Connecting Cave
+308|Medicham|3|Fighting,Psychic|Meditite -> Lv. 37 -> Medicham|R/S/OR/AS: Victory Road; D/P/Pt: Mt. Coronet, Victory Road; US/UM: Ultra Space Wilds (Yellow Wormhole)
+309|Electrike|3|Electric|Electrike -> Lv. 26 -> Manectric|R/S/E/OR/AS: Route 110, 118; D/P/Pt: Valley Windworks (Swarm); Y: Route 10; US: Route 12, Blush Mountain
+310|Manectric|3|Electric|Electrike -> Lv. 26 -> Manectric|R/S/E/OR/AS: Route 118; X/Y: Friend Safari; US: Evolve Electrike at Lv. 26
+311|Plusle|3|Electric|No evolution|R/S/E/OR/AS: Route 110; D/P/Pt: Trophy Garden; HG/SS: Hoenn Sound; X/Y: Route 5 (Horde)
+312|Minun|3|Electric|No evolution|R/S/E/OR/AS: Route 110; D/P/Pt: Trophy Garden; HG/SS: Hoenn Sound; X/Y: Route 5 (Horde)
+313|Volbeat|3|Bug|No evolution|R/S/E/OR/AS: Route 117; D/P/Pt: Route 229; B/W/B2/W2: Route 3; X/Y: Route 7
+314|Illumise|3|Bug|No evolution|R/S/E/OR/AS: Route 117; D/P/Pt: Route 229; B/W/B2/W2: Route 3; X/Y: Route 7
+315|Roselia|3|Grass,Poison|Budew -> High Friendship (Day) -> Roselia -> Shiny Stone -> Roserade|R/S/OR/AS: Route 117; D/P/Pt: Route 212, Trophy Garden; B2/W2: Lostlorn Forest; X/Y: Route 7; S/M: Ula'ula Meadow (Thursday Island Scan)
+316|Gulpin|3|Poison|Gulpin -> Lv. 26 -> Swalot|R/S/E/OR/AS: Route 112; HG/SS: Route 3; X/Y: Route 5 (Horde)
+317|Swalot|3|Poison|Gulpin -> Lv. 26 -> Swalot|B2/W2: Route 9; X/Y: Friend Safari; OR/AS: Evolve Gulpin at Lv. 26
+318|Carvanha|3|Water,Dark|Carvanha -> Lv. 30 -> Sharpedo|R/S/E/OR/AS: Route 118/119; D/P/Pt: Great Marsh; B/W/B2/W2: Village Bridge; X/Y: Route 22; S/M/US/UM: Poni Breaker Coast (Fishing)
+319|Sharpedo|3|Water,Dark|Carvanha -> Lv. 30 -> Sharpedo|R/S/E/OR/AS: Route 124–134; X/Y: Route 22 (Super Rod); S/M/US/UM: Poni Breaker Coast (SOS)
+320|Wailmer|3|Water|Wailmer -> Lv. 40 -> Wailord|R/S/E/OR/AS: Hoenn Seas; D/P/Pt: Route 223, 230; B/W/B2/W2: Undella Bay; X/Y: Route 8; S/M/US/UM: Poni Wilds, Seafolk Village
+321|Wailord|3|Water|Wailmer -> Lv. 40 -> Wailord|R/S/E/OR/AS: Route 129; B/W/B2/W2: Undella Bay (Rippling Water); S/M/US/UM: Poni Wilds (SOS)
+322|Numel|3|Fire,Ground|Numel -> Lv. 33 -> Camerupt|R/S/E/OR/AS: Route 112, Fiery Path; D/P/Pt: Route 227; B2/W2: Reversal Mountain
+323|Camerupt|3|Fire,Ground|Numel -> Lv. 33 -> Camerupt|D/P/Pt: Stark Mountain; B2/W2: Reversal Mountain; X/Y: Friend Safari; OR/AS: Evolve Numel at Lv. 33
+324|Torkoal|3|Fire|No evolution|R/S/E/OR/AS: Fiery Path; D/P/Pt: Route 227, Stark Mountain; X/Y: Route 18; S/M/US/UM: Blush Mountain, Route 12
+325|Spoink|3|Psychic|Spoink -> Lv. 32 -> Grumpig|R/S/E/OR/AS: Jagged Pass; D/P/Pt: Route 214 (Swarm); B2/W2: Reversal Mountain; X/Y: Route 8
+326|Grumpig|3|Psychic|Spoink -> Lv. 32 -> Grumpig|B2/W2: Reversal Mountain; X/Y: Friend Safari; US/UM: Ultra Space Wilds (Yellow Wormhole)
+327|Spinda|3|Normal|No evolution|R/S/E/OR/AS: Route 113; D/P/Pt: Route 227 (Swarm); X/Y: Route 21; S/M/US/UM: Ten Carat Hill
+328|Trapinch|3|Ground|Trapinch -> Lv. 35 -> Vibrava -> Lv. 45 -> Flygon|R/S/E/OR/AS: Route 111 Desert; D/P/Pt: Route 228; B2/W2: Reversal Mountain; X/Y: Route 13; S/M/US/UM: Haina Desert
+329|Vibrava|3|Ground,Dragon|Trapinch -> Lv. 35 -> Vibrava -> Lv. 45 -> Flygon|B2/W2: Reversal Mountain; S/M/US/UM: Haina Desert (SOS)
+330|Flygon|3|Ground,Dragon|Trapinch -> Lv. 35 -> Vibrava -> Lv. 45 -> Flygon|All Gen 3–7: Evolve Vibrava at Lv. 45
+331|Cacnea|3|Grass|Cacnea -> Lv. 32 -> Cacturne|R/S/E/OR/AS: Route 111 Desert; D/P/Pt: Route 228; X/Y: Friend Safari (Cacturne)
+332|Cacturne|3|Grass,Dark|Cacnea -> Lv. 32 -> Cacturne|D/P/Pt: Route 228; X/Y: Friend Safari; OR/AS: Evolve Cacnea at Lv. 32
+333|Swablu|3|Normal,Flying|Swablu -> Lv. 35 -> Altaria|R/S/E/OR/AS: Route 114/115; D/P/Pt: Route 210; B/W/B2/W2: Route 14; X/Y: Route 21
+334|Altaria|3|Dragon,Flying|Swablu -> Lv. 35 -> Altaria|R/S/E/OR/AS: Sky Pillar; B/W/B2/W2: Route 14; US/UM: Ultra Space Wilds (Red Wormhole)
+335|Zangoose|3|Normal|No evolution|R/OR: Route 114; B/W/B2/W2: Route 7, Route 23; X/Y: Route 8
+336|Seviper|3|Poison|No evolution|S/E/AS: Route 114; B/W/B2/W2: Route 7, Route 23; X/Y: Route 8
+337|Lunatone|3|Rock,Psychic|No evolution|S/AS: Meteor Falls; B/W/B2/W2: Giant Chasm; X/Y: Glittering Cave
+338|Solrock|3|Rock,Psychic|No evolution|R/E/OR: Meteor Falls; B/W/B2/W2: Giant Chasm; X/Y: Glittering Cave
+339|Barboach|3|Water,Ground|Barboach -> Lv. 30 -> Whiscash|R/S/E/OR/AS: Route 111/114; D/P/Pt: Mt. Coronet, Great Marsh; B/W: Route 8; X/Y: Route 14/19; S/M/US/UM: Seaward Cave, Paniola Town
+340|Whiscash|3|Water,Ground|Barboach -> Lv. 30 -> Whiscash|R/S/E/OR/AS/D/P/Pt: Victory Road, Great Marsh; S/M/US/UM: Vast Poni Canyon, Paniola Town (SOS)
+341|Corphish|3|Water|Corphish -> Lv. 30 -> Crawdaunt|R/S/E/OR/AS: Route 102, Petalburg City; D/P/Pt: Celestic Town; B/W: Route 3; X/Y: Route 3; US/UM: Vast Poni Canyon
+342|Crawdaunt|3|Water,Dark|Corphish -> Lv. 30 -> Crawdaunt|D/P/Pt: Celestic Town (Super Rod); X/Y: Friend Safari; US/UM: Vast Poni Canyon (SOS)
+343|Baltoy|3|Ground,Psychic|Baltoy -> Lv. 36 -> Claydol|R/S/E/OR/AS: Route 111 Desert; D/P/Pt: Route 206 (Pokeradar); B2/W2: Relic Castle; US: Haina Desert
+344|Claydol|3|Ground,Psychic|Baltoy -> Lv. 36 -> Claydol|R/S/E/OR/AS: Sky Pillar; B/W/B2/W2: Relic Castle; US: Haina Desert (SOS)
+345|Lileep|3|Rock,Grass|Lileep -> Lv. 40 -> Cradily|R/S/E/OR/AS/D/P/Pt/B/W/B2/W2/X/Y: Revive Root Fossil; UM: Konikoni City (Buy Root Fossil)
+346|Cradily|3|Rock,Grass|Lileep -> Lv. 40 -> Cradily|All Gen 3–7: Evolve Lileep at Lv. 40
+347|Anorith|3|Rock,Bug|Anorith -> Lv. 40 -> Armaldo|R/S/E/OR/AS/D/P/Pt/B/W/B2/W2/X/Y: Revive Claw Fossil; US: Konikoni City (Buy Claw Fossil)
+348|Armaldo|3|Rock,Bug|Anorith -> Lv. 40 -> Armaldo|All Gen 3–7: Evolve Anorith at Lv. 40
+349|Feebas|3|Water|Feebas -> Max Beauty + Lv. Up OR Trade w/ Prism Scale -> Milotic|R/S/E/OR/AS: Route 119; D/P/Pt: Mt. Coronet; B/W/B2/W2: Route 1 (Rippling Water); S/M/US/UM: Brooklet Hill (Bubbling Spots)
+350|Milotic|3|Water|Feebas -> Max Beauty (RSE/ORAS) OR Trade w/ Prism Scale (Gen 5–7) -> Milotic|B/W/B2/W2: Route 1 (Rare Rippling Water); Gen 5–7: Link Trade Feebas holding Prism Scale
+351|Castform|3|Normal|No evolution|R/S/E/OR/AS: Weather Institute (Gift); D/P/Pt: Trophy Garden; B/W/B2/W2: Route 6 (SOS/Grass); S/M/US/UM: Exeggutor Island, Route 17 (Weather SOS)
+352|Kecleon|3|Normal|No evolution|R/S/E/OR/AS: Route 118–123; D: Route 210; X/Y: Friend Safari; S/M/US/UM: Dividing Peak Tunnel (SOS) / Lush Jungle (USUM)
+353|Shuppet|3|Ghost|Shuppet -> Lv. 37 -> Banette|R/S/E/OR/AS: Mt. Pyre; D/P/Pt: Route 225; B2/W2: Strange House; X/Y: Friend Safari; US/UM: Thrifty Megamart
+354|Banette|3|Ghost|Shuppet -> Lv. 37 -> Banette|R/S/E/OR/AS: Sky Pillar; D/P/Pt: Route 225; B/W/B2/W2: Strange House; X/Y: Pokemon Village; US/UM: Thrifty Megamart (SOS)
+355|Duskull|3|Ghost|Duskull -> Lv. 37 -> Dusclops -> Trade w/ Reaper Cloth -> Dusknoir|R/S/E/OR/AS: Mt. Pyre; D/P: Route 224; Pt: Lost Tower; X/Y: Friend Safari
+356|Dusclops|3|Ghost|Duskull -> Lv. 37 -> Dusclops -> Trade w/ Reaper Cloth -> Dusknoir|D/P/Pt: Turnback Cave; X/Y: Friend Safari; OR/AS: Evolve Duskull at Lv. 37
+357|Tropius|3|Grass,Flying|No evolution|R/S/E/OR/AS: Route 119; D/P/Pt: Great Marsh; B/W: Route 14; X/Y: Friend Safari; US/UM: Exeggutor Island
+358|Chimecho|3|Psychic|Chingling -> High Friendship (Night) -> Chimecho|R/S/E/OR/AS: Mt. Pyre Summit; D/P/Pt: Mt. Coronet, Sendoff Spring; B/W/B2/W2: Abundant Shrine; X/Y: Route 7 (Breed/Evolve Chingling)
+359|Absol|3|Dark|No evolution|R/S/E/OR/AS: Route 120; D/P/Pt: Mt. Coronet (Swarm); B/W/B2/W2: Route 13; X/Y: Route 8; S/M/US/UM: Tapu Village, Mount Lanakila
+360|Wynaut|3|Psychic|Wynaut -> Lv. 15 -> Wobbuffet|R/S/E/OR/AS: Lavaridge Egg / Mirage Island; B/W/B2/W2: White Forest; Gen 3–7: Breed Wobbuffet w/ Lax Incense
+361|Snorunt|3|Ice|Snorunt -> Lv. 42 -> Glalie (or Dawn Stone on Female -> Froslass)|R/S/E/OR/AS: Shoal Cave; D/P/Pt: Acuity Lakefront (Pokeradar); X/Y: Friend Safari; S/M/US/UM: Tapu Village, Mount Lanakila
+362|Glalie|3|Ice|Snorunt -> Lv. 42 -> Glalie|X/Y: Friend Safari; S/M/US/UM: Mount Lanakila (SOS), or evolve Snorunt at Lv. 42
+363|Spheal|3|Ice,Water|Spheal -> Lv. 32 -> Sealeo -> Lv. 44 -> Walrein|R/S/E/OR/AS: Shoal Cave; Pt: Route 226/230; B/W: Undella Bay (Winter); X/Y: Friend Safari; S/M: Route 7 (Monday Island Scan)
+364|Sealeo|3|Ice,Water|Spheal -> Lv. 32 -> Sealeo -> Lv. 44 -> Walrein|B/W/B2/W2: Undella Bay (Winter); R/S/E/OR/AS: Evolve Spheal at Lv. 32
+365|Walrein|3|Ice,Water|Spheal -> Lv. 32 -> Sealeo -> Lv. 44 -> Walrein|B/W/B2/W2: Undella Bay (Winter Rippling Water); All Gen 3–7: Evolve Sealeo at Lv. 44
+366|Clamperl|3|Water|Clamperl -> Trade w/ DeepSeaTooth -> Huntail (or DeepSeaScale -> Gorebyss)|R/S/E/OR/AS: Underwater Routes; D/P/Pt: Route 219; B/W/B2/W2: Route 4; X/Y: Route 12; US/UM: Melemele Sea (Fishing)
+367|Huntail|3|Water|Clamperl -> Trade w/ DeepSeaTooth -> Huntail|B/W/B2/W2: Route 4 (Rippling Water); US/UM: Melemele Sea (SOS Day); All Gen 3–7: Link Trade Clamperl w/ DeepSeaTooth
+368|Gorebyss|3|Water|Clamperl -> Trade w/ DeepSeaScale -> Gorebyss|B/W/B2/W2: Route 4 (Rippling Water); US/UM: Melemele Sea (SOS Night); All Gen 3–7: Link Trade Clamperl w/ DeepSeaScale
+369|Relicanth|3|Water,Rock|No evolution|R/S/E/OR/AS: Underwater Routes; D/P/Pt: Route 226; B/W/B2/W2: Route 4; X/Y: Cyllage City; S/M/US/UM: Poni Breaker Coast (Fishing)
+370|Luvdisc|3|Water|No evolution|R/S/E/OR/AS: Route 128; D/P/Pt: Route 224; B/W/B2/W2: Route 4, Undella Bay; X/Y: Route 8; S/M/US/UM: Route 9, Melemele Sea
+371|Bagon|3|Dragon|Bagon -> Lv. 30 -> Shelgon -> Lv. 50 -> Salamence|R/S/E/OR/AS: Meteor Falls; D/P: Route 210 (Pokeradar); B2/W2: Hidden Grotto; X/Y: Route 8; S/M/US/UM: Route 3, Kala'e Bay
+372|Shelgon|3|Dragon|Bagon -> Lv. 30 -> Shelgon -> Lv. 50 -> Salamence|X/Y: Friend Safari; S/M/US/UM: Kala'e Bay (Rare SOS); All Gen 3–7: Evolve Bagon at Lv. 30
+373|Salamence|3|Dragon,Flying|Bagon -> Lv. 30 -> Shelgon -> Lv. 50 -> Salamence|S/M/US/UM: Route 3 (1% SOS from Bagon); All Gen 3–7: Evolve Shelgon at Lv. 50
+374|Beldum|3|Steel,Psychic|Beldum -> Lv. 20 -> Metang -> Lv. 45 -> Metagross|R/S/E/OR/AS: Steven's House Gift; D/P/Pt: Route 228 (Swarm); B/W: Giant Chasm (Metang); S/M/US/UM: Mount Hokulani
+375|Metang|3|Steel,Psychic|Beldum -> Lv. 20 -> Metang -> Lv. 45 -> Metagross|B/W/B2/W2: Giant Chasm; X/Y: Friend Safari; S/M/US/UM: Evolve Beldum at Lv. 20
+376|Metagross|3|Steel,Psychic|Beldum -> Lv. 20 -> Metang -> Lv. 45 -> Metagross|B/W/B2/W2: Giant Chasm (Rustling Grass); All Gen 3–7: Evolve Metang at Lv. 45
+377|Regirock|3|Rock|Legendary (No evolution)|R/S/E/OR/AS: Desert Ruins; Pt: Rock Peak Ruins; B2: Underground Ruins; US/UM: Ultra Space Wilds (Yellow Wormhole)
+378|Regice|3|Ice|Legendary (No evolution)|R/S/E/OR/AS: Island Cave; Pt: Iceberg Ruins; W2: Underground Ruins; US/UM: Ultra Space Wilds (Yellow Wormhole)
+379|Registeel|3|Steel|Legendary (No evolution)|R/S/E/OR/AS: Ancient Tomb; Pt: Iron Ruins; B2/W2: Underground Ruins (Key); US/UM: Ultra Space Wilds (Yellow Wormhole)
+380|Latias|3|Dragon,Psychic|Legendary (No evolution)|S/E/AS: Hoenn / Southern Island; HG: Roaming Kanto; W2: Dreamyard; UM: Ultra Space Wilds (Red Wormhole)
+381|Latios|3|Dragon,Psychic|Legendary (No evolution)|R/E/OR: Hoenn / Southern Island; SS: Roaming Kanto; B2: Dreamyard; US: Ultra Space Wilds (Red Wormhole)
+382|Kyogre|3|Water|Legendary (No evolution)|S/E/AS: Cave of Origin / Marine Cave; HG: Embedded Tower; UM: Ultra Space Wilds (Blue Wormhole)
+383|Groudon|3|Ground|Legendary (No evolution)|R/E/OR: Cave of Origin / Terra Cave; SS: Embedded Tower; US: Ultra Space Wilds (Yellow Wormhole)
+384|Rayquaza|3|Dragon,Flying|Legendary (No evolution)|R/S/E/OR/AS: Sky Pillar Summit; HG/SS: Embedded Tower; US/UM: Ultra Space Wilds (Red Wormhole w/ Kyogre & Groudon)
+385|Jirachi|3|Steel,Psychic|Mythical (No evolution)|Colosseum Bonus Disc; Gen 4–7 Mythical Event distributions
+386|Deoxys|3|Psychic|Mythical (No evolution)|FR/LG/E: Birth Island; OR/AS: Sky Pillar (Delta Episode); Event distributions
+387|Turtwig|4|Grass|Turtwig -> Lv. 18 -> Grotle -> Lv. 32 -> Torterra|D/P/Pt: Lake Verity / Sandgem Town (Starter); US/UM: Hau'oli City (Wednesday Island Scan - Grotle, breed)
+388|Grotle|4|Grass|Turtwig -> Lv. 18 -> Grotle -> Lv. 32 -> Torterra|D/P/Pt: Evolve Turtwig at Lv. 18; US/UM: Hau'oli City (Wednesday Island Scan)
+389|Torterra|4|Grass,Ground|Turtwig -> Lv. 18 -> Grotle -> Lv. 32 -> Torterra|All Gen 4–7: Evolve Grotle at Lv. 32
+390|Chimchar|4|Fire|Chimchar -> Lv. 14 -> Monferno -> Lv. 36 -> Infernape|D/P/Pt: Lake Verity / Sandgem Town (Starter); US/UM: Route 11 (Thursday Island Scan - Monferno, breed)
+391|Monferno|4|Fire,Fighting|Chimchar -> Lv. 14 -> Monferno -> Lv. 36 -> Infernape|D/P/Pt: Evolve Chimchar at Lv. 14; US/UM: Route 11 (Thursday Island Scan)
+392|Infernape|4|Fire,Fighting|Chimchar -> Lv. 14 -> Monferno -> Lv. 36 -> Infernape|All Gen 4–7: Evolve Monferno at Lv. 36
+393|Piplup|4|Water|Piplup -> Lv. 16 -> Prinplup -> Lv. 36 -> Empoleon|D/P/Pt: Lake Verity / Sandgem Town (Starter); US/UM: Poni Plains (Friday Island Scan - Prinplup, breed)
+394|Prinplup|4|Water|Piplup -> Lv. 16 -> Prinplup -> Lv. 36 -> Empoleon|D/P/Pt: Evolve Piplup at Lv. 16; US/UM: Poni Plains (Friday Island Scan)
+395|Empoleon|4|Water,Steel|Piplup -> Lv. 16 -> Prinplup -> Lv. 36 -> Empoleon|All Gen 4–7: Evolve Prinplup at Lv. 36
+396|Starly|4|Normal,Flying|Starly -> Lv. 14 -> Staravia -> Lv. 34 -> Staraptor|D/P/Pt: Route 201–204; HG/SS: Pewter City (Headbutt); W2: White Forest; X/Y: Route 11; S/M: Route 3 (Monday Island Scan - Staravia, breed)
+397|Staravia|4|Normal,Flying|Starly -> Lv. 14 -> Staravia -> Lv. 34 -> Staraptor|D/P/Pt: Route 209/210, Trophy Garden; X/Y: Route 11 (Horde); S/M: Route 3 (Island Scan)
+398|Staraptor|4|Normal,Flying|Starly -> Lv. 14 -> Staravia -> Lv. 34 -> Staraptor|All Gen 4–7: Evolve Staravia at Lv. 34
+399|Bidoof|4|Normal|Bidoof -> Lv. 15 -> Bibarel|D/P/Pt: Route 201–205; HG/SS: Sinnoh Sound; X/Y: Route 3, Route 22
+400|Bibarel|4|Normal,Water|Bidoof -> Lv. 15 -> Bibarel|D/P/Pt: Route 208–212, Great Marsh; B/W: Village Bridge; X/Y: Route 22, Friend Safari
+401|Kricketot|4|Bug|Kricketot -> Lv. 10 -> Kricketune|D/P/Pt: Route 202–207 (Morning/Night); HG/SS: Bug Catching Contest; OR/AS: Mirage Forest (Breed Kricketune)
+402|Kricketune|4|Bug|Kricketot -> Lv. 10 -> Kricketune|D/P/Pt: Route 206, 210, Trophy Garden; OR/AS: Mirage Forest
+403|Shinx|4|Electric|Shinx -> Lv. 15 -> Luxio -> Lv. 30 -> Luxray|D/P/Pt: Route 202–204; HG/SS: Sinnoh Sound; W2: White Forest; X/Y: Friend Safari (Luxio); S/M: Route 8 (Tuesday Island Scan - Luxio)
+404|Luxio|4|Electric|Shinx -> Lv. 15 -> Luxio -> Lv. 30 -> Luxray|D/P/Pt: Route 222, Fuego Ironworks; X/Y: Friend Safari; S/M: Route 8 (Tuesday Island Scan)
+405|Luxray|4|Electric|Shinx -> Lv. 15 -> Luxio -> Lv. 30 -> Luxray|All Gen 4–7: Evolve Luxio at Lv. 30
+406|Budew|4|Grass,Poison|Budew -> High Friendship (Daytime) -> Roselia -> Shiny Stone -> Roserade|D/P/Pt: Route 204, Eterna Forest; HG/SS: Sinnoh Sound; X/Y: Route 4; OR/AS: Breed Roselia w/ Rose Incense
+407|Roserade|4|Grass,Poison|Budew -> High Friendship (Day) -> Roselia -> Shiny Stone -> Roserade|All Gen 4–7: Use Shiny Stone on Roselia
+408|Cranidos|4|Rock|Cranidos -> Lv. 30 -> Rampardos|D/P/Pt/B/W/B2/W2/X/Y/OR/AS: Revive Skull Fossil; Sun/US: Konikoni City (Buy Skull Fossil)
+409|Rampardos|4|Rock|Cranidos -> Lv. 30 -> Rampardos|All Gen 4–7: Evolve Cranidos at Lv. 30
+410|Shieldon|4|Rock,Steel|Shieldon -> Lv. 30 -> Bastiodon|D/P/Pt/B/W/B2/W2/X/Y/OR/AS: Revive Armor Fossil; Moon/UM: Konikoni City (Buy Armor Fossil)
+411|Bastiodon|4|Rock,Steel|Shieldon -> Lv. 30 -> Bastiodon|All Gen 4–7: Evolve Shieldon at Lv. 30
+412|Burmy|4|Bug|Burmy -> Lv. 20 -> Wormadam (Female) or Mothim (Male)|D/P/Pt: Honey Trees; HG/SS: Headbutt trees; X/Y: Route 3
+413|Wormadam|4|Bug,Grass|Burmy (Female) -> Lv. 20 -> Wormadam (Cloak depends on battle terrain)|All Gen 4–7: Evolve Female Burmy at Lv. 20
+414|Mothim|4|Bug,Flying|Burmy (Male) -> Lv. 20 -> Mothim|All Gen 4–7: Evolve Male Burmy at Lv. 20
+415|Combee|4|Bug,Flying|Combee (Female) -> Lv. 21 -> Vespiquen|D/P/Pt: Honey Trees; HG/SS: Bug Catching Contest; B/W/B2/W2: Route 12; X/Y: Route 4
+416|Vespiquen|4|Bug,Flying|Combee (Female) -> Lv. 21 -> Vespiquen|B/W/B2/W2: Lostlorn Forest (Rustling Grass); All Gen 4–7: Evolve Female Combee at Lv. 21
+417|Pachirisu|4|Electric|No evolution|D/P/Pt: Valley Windworks, Route 205; B/W/B2/W2: Route 3 (Swarm); X/Y: Route 12, Friend Safari
+418|Buizel|4|Water|Buizel -> Lv. 26 -> Floatzel|D/P/Pt: Valley Windworks, Route 205; HG/SS: Sinnoh Sound; B/W/B2/W2: Route 11; X/Y: Route 21 (Breed Floatzel)
+419|Floatzel|4|Water|Buizel -> Lv. 26 -> Floatzel|D/P/Pt: Route 213, Victory Road; B/W/B2/W2: Route 11, 23; X/Y: Route 21, Victory Road; US/UM: Ultra Space Wilds (Blue Wormhole)
+420|Cherubi|4|Grass|Cherubi -> Lv. 25 -> Cherrim|D/P/Pt: Honey Trees; HG/SS: National Park (Headbutt); OR/AS: Mirage Forest
+421|Cherrim|4|Grass|Cherubi -> Lv. 25 -> Cherrim|All Gen 4–7: Evolve Cherubi at Lv. 25
+422|Shellos|4|Water|Shellos -> Lv. 30 -> Gastrodon|D/P/Pt: Route 205, Valley Windworks; X/Y: Friend Safari (Breed Gastrodon); OR/AS: Route 103/110 (DexNav); S/M/US/UM: Route 7 (SOS - Breed Gastrodon)
+423|Gastrodon|4|Water,Ground|Shellos -> Lv. 30 -> Gastrodon|D/P/Pt: Route 218, 224; X/Y: Friend Safari; S/M/US/UM: Poni Wilds, Exeggutor Island
+424|Ambipom|4|Normal|Aipom -> Level up knowing Double Hit -> Ambipom|All Gen 4–7: Level up Aipom knowing Double Hit (learned at Lv. 32)
+425|Drifloon|4|Ghost,Flying|Drifloon -> Lv. 28 -> Drifblim|D/P/Pt: Valley Windworks (Fridays); B/W: Route 13 (Swarm); S/M/US/UM: Hau'oli Cemetery (Daytime)
+426|Drifblim|4|Ghost,Flying|Drifloon -> Lv. 28 -> Drifblim|B/W/B2/W2: Route 13; X/Y: Friend Safari; US/UM: Ultra Space Wilds (Red Wormhole)
+427|Buneary|4|Normal|Buneary -> High Friendship -> Lopunny|D/P/Pt: Eterna Forest; B2: Castelia Park; OR/AS: Safari Zone; US/UM: Route 1 (Hau'oli Outskirts), Poni Grove
+428|Lopunny|4|Normal|Buneary -> High Friendship -> Lopunny|All Gen 4–7: Level up Buneary with High Friendship; US/UM: Poni Grove (SOS)
+429|Mismagius|4|Ghost|Misdreavus -> Dusk Stone -> Mismagius|All Gen 4–7: Use Dusk Stone on Misdreavus
+430|Honchkrow|4|Dark,Flying|Murkrow -> Dusk Stone -> Honchkrow|All Gen 4–7: Use Dusk Stone on Murkrow
+431|Glameow|4|Normal|Glameow -> Lv. 38 -> Purugly|Pearl: Route 218, 222; W2: Funfest Mission; OR/AS: Mirage Forest (Breed Purugly)
+432|Purugly|4|Normal|Glameow -> Lv. 38 -> Purugly|Pearl: Route 222, 229; OR/AS: Mirage Forest
+433|Chingling|4|Psychic|Chingling -> High Friendship (Nighttime) -> Chimecho|D/P/Pt: Mt. Coronet, Lake Valor; HG/SS: Sinnoh Sound; X/Y: Route 11
+434|Stunky|4|Poison,Dark|Stunky -> Lv. 34 -> Skuntank|Diamond: Route 206, 214; X/Y: Route 11 (Horde)
+435|Skuntank|4|Poison,Dark|Stunky -> Lv. 34 -> Skuntank|Diamond: Route 221, 225; X/Y: Evolve Stunky at Lv. 34
+436|Bronzor|4|Steel,Psychic|Bronzor -> Lv. 33 -> Bronzong|D/P/Pt: Wayward Cave, Mt. Coronet; HG/SS: Sinnoh Sound; B/W/B2/W2: Abundant Shrine; X/Y: Friend Safari (Bronzong)
+437|Bronzong|4|Steel,Psychic|Bronzor -> Lv. 33 -> Bronzong|D/P/Pt: Mt. Coronet, Turnback Cave; B/W/B2/W2: Abundant Shrine; X/Y: Friend Safari
+438|Bonsly|4|Rock|Bonsly -> Level up knowing Mimic -> Sudowoodo|Pearl: Route 209, Trophy Garden; Pt: Trophy Garden; X/Y: Route 20 (Breed Sudowoodo); S/M/US/UM: Route 1, Lush Jungle
+439|Mime Jr.|4|Psychic,Fairy|Mime Jr. -> Level up knowing Mimic -> Mr. Mime|Diamond: Route 209, Trophy Garden; Pt: Route 209/210; X/Y: Reflection Cave (Horde); US/UM: Hau'oli City
+440|Happiny|4|Normal|Happiny -> Level up holding Oval Stone (Day) -> Chansey -> High Friendship -> Blissey|D/P/Pt: Hearthome City (Egg), Trophy Garden; OR/AS: Mirage Island; S/M/US/UM: Route 1, Mount Hokulani
+441|Chatot|4|Normal,Flying|No evolution|D/P/Pt: Route 222, 224; HG/SS: Sinnoh Sound; X/Y: Azure Bay
+442|Spiritomb|4|Ghost,Dark|No evolution|D/P/Pt: Route 209 Hallowed Tower; X/Y: Friend Safari; OR/AS: Sea Mauville (Odd Keystone)
+443|Gible|4|Dragon,Ground|Gible -> Lv. 24 -> Gabite -> Lv. 48 -> Garchomp|D/P/Pt: Wayward Cave (Secret Entrance); B2: Black Tower (Gift); X/Y: Route 13; S/M/US/UM: Haina Desert (Sandstorm SOS from Gabite)
+444|Gabite|4|Dragon,Ground|Gible -> Lv. 24 -> Gabite -> Lv. 48 -> Garchomp|D/P/Pt: Victory Road; X/Y: Friend Safari; S/M/US/UM: Haina Desert (Sandstorm SOS)
+445|Garchomp|4|Dragon,Ground|Gible -> Lv. 24 -> Gabite -> Lv. 48 -> Garchomp|All Gen 4–7: Evolve Gabite at Lv. 48
+446|Munchlax|4|Normal|Munchlax -> High Friendship -> Snorlax|D/P/Pt: Honey Trees; S/M/US/UM: Route 1 (Hau'oli Outskirts), Route 1 (Trade/Breed Snorlax w/ Full Incense)
+447|Riolu|4|Fighting|Riolu -> High Friendship (Daytime) -> Lucario|D/P/Pt: Iron Island (Riley Egg); B2/W2: Floccesy Ranch; X/Y: Route 22; S/M/US/UM: Poni Grove
+448|Lucario|4|Fighting,Steel|Riolu -> High Friendship (Daytime) -> Lucario|X/Y: Tower of Mastery (Gift); S/M/US/UM: Poni Grove (SOS); All Gen 4–7: Level up Riolu w/ High Friendship (Day)
+449|Hippopotas|4|Ground|Hippopotas -> Lv. 34 -> Hippowdon|D/P/Pt: Ruin Maniac Cave; B/W/B2/W2: Route 4 (Breed Hippowdon); X/Y: Route 9
+450|Hippowdon|4|Ground|Hippopotas -> Lv. 34 -> Hippowdon|D/P/Pt: Route 228; B/W/B2/W2: Route 4 (Sandstorm); US/UM: Ultra Space Wilds (Yellow Wormhole)
+451|Skorupi|4|Poison,Bug|Skorupi -> Lv. 40 -> Drapion|D/P/Pt: Great Marsh; B2/W2: Reversal Mountain; X/Y: Route 14–19
+452|Drapion|4|Poison,Dark|Skorupi -> Lv. 40 -> Drapion|D/P/Pt: Great Marsh; B2/W2: Reversal Mountain; X/Y: Route 19; US/UM: Ultra Space Wilds (Yellow Wormhole)
+453|Croagunk|4|Poison,Fighting|Croagunk -> Lv. 37 -> Toxicroak|D/P/Pt: Great Marsh; B2/W2: Route 8; X/Y: Route 7
+454|Toxicroak|4|Poison,Fighting|Croagunk -> Lv. 37 -> Toxicroak|D/P/Pt: Great Marsh; B2/W2: Route 8, Icirrus City; X/Y: Friend Safari
+455|Carnivine|4|Grass|No evolution|D/P/Pt: Great Marsh; HG/SS: Sinnoh Sound; B/W/B2/W2: Route 18; X/Y: Route 14
+456|Finneon|4|Water|Finneon -> Lv. 31 -> Lumineon|D/P/Pt: Route 205–221 (Good Rod); B/W/B2/W2: Route 17/18; OR/AS: Mirage Cave (Surf); S/M/US/UM: Melemele Sea, Route 7/8
+457|Lumineon|4|Water|Finneon -> Lv. 31 -> Lumineon|D/P/Pt: Route 218–221 (Super Rod); B/W/B2/W2: Route 17/18; S/M/US/UM: Poni Breaker Coast, Route 15
+458|Mantyke|4|Water,Flying|Mantyke -> Level up with Remoraid in party -> Mantine|D/P/Pt: Route 223, Sunyshore City; B2/W2: Undella Bay; X/Y: Route 12 (Breed Mantine w/ Wave Incense); US/UM: Melemele Sea (USUM)
+459|Snover|4|Grass,Ice|Snover -> Lv. 40 -> Abomasnow|D/P/Pt: Route 216, Mt. Coronet; B/W/B2/W2: Frost Cavern (Breed); X/Y: Route 17
+460|Abomasnow|4|Grass,Ice|Snover -> Lv. 40 -> Abomasnow|D/P/Pt: Mt. Coronet; X/Y: Route 17, Frost Cavern; US/UM: Ultra Space Wilds (Green Wormhole)
+461|Weavile|4|Dark,Ice|Sneasel -> Level up holding Razor Claw (Night) -> Weavile|All Gen 4–7: Level up Sneasel at Night while holding Razor Claw
+462|Magnezone|4|Electric,Steel|Magnemite -> Lv. 30 -> Magneton -> Level up in Special Magnetic Field -> Magnezone|D/P/Pt: Mt. Coronet; B/W/B2/W2: Chargestone Cave; X/Y: Route 13; OR/AS: New Mauville; S/M/US/UM: Vast Poni Canyon / Blush Mountain (USUM)
+463|Lickilicky|4|Normal|Lickitung -> Level up knowing Rollout -> Lickilicky|All Gen 4–7: Level up Lickitung knowing Rollout (learned at Lv. 33)
+464|Rhyperior|4|Ground,Rock|Rhyhorn -> Lv. 42 -> Rhydon -> Trade w/ Protector -> Rhyperior|All Gen 4–7: Link Trade Rhydon holding Protector
+465|Tangrowth|4|Grass|Tangela -> Level up knowing Ancient Power -> Tangrowth|All Gen 4–7: Level up Tangela knowing Ancient Power (learned at Lv. 33–38)
+466|Electivire|4|Electric|Elekid -> Lv. 30 -> Electabuzz -> Trade w/ Electirizer -> Electivire|All Gen 4–7: Link Trade Electabuzz holding Electirizer
+467|Magmortar|4|Fire|Magby -> Lv. 30 -> Magmar -> Trade w/ Magmarizer -> Magmortar|All Gen 4–7: Link Trade Magmar holding Magmarizer
+468|Togekiss|4|Fairy,Flying|Togepi -> High Friendship -> Togetic -> Shiny Stone -> Togekiss|All Gen 4–7: Use Shiny Stone on Togetic; S/M: Nula'ula Meadow (Tuesday Island Scan)
+469|Yanmega|4|Bug,Flying|Yanma -> Level up knowing Ancient Power -> Yanmega|All Gen 4–7: Level up Yanma knowing Ancient Power; US/UM: Ultra Space Wilds (Yellow Wormhole)
+470|Leafeon|4|Grass|Eevee -> Level up near Moss Rock -> Leafeon|D/P/Pt: Eterna Forest; B/W/B2/W2: Pinwheel Forest; X/Y: Route 20; OR/AS: Petalburg Woods; S/M/US/UM: Lush Jungle
+471|Glaceon|4|Ice|Eevee -> Level up near Ice Rock -> Glaceon|D/P/Pt: Route 217; B/W/B2/W2: Twist Mountain; X/Y: Frost Cavern; OR/AS: Shoal Cave; S/M/US/UM: Mount Lanakila
+472|Gliscor|4|Ground,Flying|Gligar -> Level up holding Razor Fang (Night) -> Gliscor|All Gen 4–7: Level up Gligar at Night while holding Razor Fang
+473|Mamoswine|4|Ice,Ground|Swinub -> Lv. 33 -> Piloswine -> Level up knowing Ancient Power -> Mamoswine|All Gen 4–7: Level up Piloswine knowing Ancient Power
+474|Porygon-Z|4|Normal|Porygon -> Trade w/ Up-Grade -> Porygon2 -> Trade w/ Dubious Disc -> Porygon-Z|All Gen 4–7: Link Trade Porygon2 holding Dubious Disc
+475|Gallade|4|Psychic,Fighting|Ralts -> Lv. 20 -> Kirlia -> Dawn Stone on Male -> Gallade|All Gen 4–7: Use Dawn Stone on Male Kirlia
+476|Probopass|4|Rock,Steel|Nosepass -> Level up in Special Magnetic Field -> Probopass|D/P/Pt: Mt. Coronet; B/W/B2/W2: Chargestone Cave; X/Y: Route 13; OR/AS: New Mauville; S/M/US/UM: Vast Poni Canyon / Blush Mountain (USUM)
+477|Dusknoir|4|Ghost|Duskull -> Lv. 37 -> Dusclops -> Trade w/ Reaper Cloth -> Dusknoir|All Gen 4–7: Link Trade Dusclops holding Reaper Cloth
+478|Froslass|4|Ice,Ghost|Snorunt -> Dawn Stone on Female -> Froslass|All Gen 4–7: Use Dawn Stone on Female Snorunt
+479|Rotom|4|Electric,Ghost|No evolution (Form changes via Appliances)|D/P/Pt: Old Chateau (TV at Night); B/W: Route 15 (Trade Ditto); X/Y: Lost Hotel (Tuesdays); US/UM: Poni Gauntlet (Tuesday Island Scan)
+480|Uxie|4|Psychic|Legendary (No evolution)|D/P/Pt: Lake Acuity; B2/W2: Nacrene City; OR/AS: Nameless Cavern; US/UM: Ultra Space Wilds (Yellow Wormhole)
+481|Mesprit|4|Psychic|Legendary (No evolution)|D/P/Pt: Lake Verity (Roaming); B2/W2: Celestial Tower; OR/AS: Nameless Cavern; US/UM: Ultra Space Wilds (Yellow Wormhole)
+482|Azelf|4|Psychic|Legendary (No evolution)|D/P/Pt: Lake Valor; B2/W2: Route 23; OR/AS: Nameless Cavern; US/UM: Ultra Space Wilds (Yellow Wormhole)
+483|Dialga|4|Steel,Dragon|Legendary (No evolution)|Diamond/Pt: Spear Pillar; HG/SS: Sinjoh Ruins (Arceus Event); AS: Soaring w/ Trio; US: Ultra Space Wilds (Blue Wormhole)
+484|Palkia|4|Water,Dragon|Legendary (No evolution)|Pearl/Pt: Spear Pillar; HG/SS: Sinjoh Ruins (Arceus Event); OR: Soaring w/ Trio; UM: Ultra Space Wilds (Blue Wormhole)
+485|Heatran|4|Fire,Steel|Legendary (No evolution)|D/P/Pt: Stark Mountain; B2/W2: Reversal Mountain; OR/AS: Scorched Slab; US: Ultra Space Wilds (Yellow Wormhole)
+486|Regigigas|4|Normal|Legendary (No evolution)|D/P/Pt: Snowpoint Temple (w/ Regi Trio); B2/W2: Twist Mountain; OR/AS: Island Cave; UM: Ultra Space Wilds (Yellow Wormhole)
+487|Giratina|4|Ghost,Dragon|Legendary (No evolution)|D/P: Turnback Cave; Pt: Distortion World; HG/SS: Sinjoh Ruins; OR/AS: Soaring w/ Dialga & Palkia; US/UM: Ultra Space Wilds (Green Wormhole w/ Dialga & Palkia)
+488|Cresselia|4|Psychic|Legendary (No evolution)|D/P/Pt: Fullmoon Island (Roaming); B2/W2: Marvelous Bridge; OR/AS: Crescent Isle; US/UM: Ultra Space Wilds (Blue Wormhole)
+489|Phione|4|Water|Mythical (Does not evolve into Manaphy)|All Gen 4–7: Breed Manaphy with Ditto
+490|Manaphy|4|Water|Mythical (No evolution)|Pokemon Ranger Egg transfer; Mythical Event distributions
+491|Darkrai|4|Dark|Mythical (No evolution)|Platinum: Newmoon Island (Member Card Event); Gen 4–7 Mythical Event distributions
+492|Shaymin|4|Grass|Mythical (No evolution)|Platinum: Flower Paradise (Oak's Letter Event); Gen 4–7 Mythical Event distributions
+493|Arceus|4|Normal|Mythical (No evolution)|Gen 4–7 Mythical Event distributions (20th Anniversary / Toys"R"Us / Dream World)
+494|Victini|5|Psychic,Fire|Mythical (No evolution)|B/W: Liberty Garden (Liberty Pass Event); Gen 5–7 Mythical Event distributions
+495|Snivy|5|Grass|Snivy -> Lv. 17 -> Servine -> Lv. 36 -> Serperior|B/W: Nuvema Town (Starter); B2/W2: Aspertia City (Starter); OR/AS: Route 101 (Birch Post-Game); S/M: Exeggutor Island (Thursday Island Scan - Serperior, breed)
+496|Servine|5|Grass|Snivy -> Lv. 17 -> Servine -> Lv. 36 -> Serperior|B/W/B2/W2/OR/AS/S/M: Evolve Snivy at Lv. 17
+497|Serperior|5|Grass|Snivy -> Lv. 17 -> Servine -> Lv. 36 -> Serperior|S/M: Exeggutor Island (Thursday Island Scan); All Gen 5–7: Evolve Servine at Lv. 36
+498|Tepig|5|Fire|Tepig -> Lv. 17 -> Pignite -> Lv. 36 -> Emboar|B/W: Nuvema Town (Starter); B2/W2: Aspertia City (Starter); OR/AS: Route 101 (Birch Post-Game); S/M: Poni Plains (Saturday Island Scan - Emboar, breed)
+499|Pignite|5|Fire,Fighting|Tepig -> Lv. 17 -> Pignite -> Lv. 36 -> Emboar|B/W/B2/W2/OR/AS/S/M: Evolve Tepig at Lv. 17
+500|Emboar|5|Fire,Fighting|Tepig -> Lv. 17 -> Pignite -> Lv. 36 -> Emboar|S/M: Poni Plains (Saturday Island Scan); All Gen 5–7: Evolve Pignite at Lv. 36
+501|Oshawott|5|Water|Oshawott -> Lv. 17 -> Dewott -> Lv. 36 -> Samurott|B/W: Nuvema Town (Starter); B2/W2: Aspertia City (Starter); OR/AS: Route 101 (Birch Post-Game); S/M: Akala Outskirts (Friday Island Scan - Samurott, breed)
+502|Dewott|5|Water|Oshawott -> Lv. 17 -> Dewott -> Lv. 36 -> Samurott|B/W/B2/W2/OR/AS/S/M: Evolve Oshawott at Lv. 17
+503|Samurott|5|Water|Oshawott -> Lv. 17 -> Dewott -> Lv. 36 -> Samurott|S/M: Akala Outskirts (Friday Island Scan); All Gen 5–7: Evolve Dewott at Lv. 36
+504|Patrat|5|Normal|Patrat -> Lv. 20 -> Watchog|B/W: Route 1, Route 2, Dreamyard; B2/W2: Route 19, Route 20; X/Y: Route 15 (Breed Watchog)
+505|Watchog|5|Normal|Patrat -> Lv. 20 -> Watchog|B/W: Route 7, Route 15; B2/W2: Route 1, Route 7; X/Y: Route 15
+506|Lillipup|5|Normal|Lillipup -> Lv. 16 -> Herdier -> Lv. 32 -> Stoutland|B/W: Route 1, Route 2; B2/W2: Floccesy Ranch; X/Y: Friend Safari (Lillipup); OR/AS: Route 101 (DexNav); S/M/US/UM: Route 4, Route 5, Paniola Ranch
+507|Herdier|5|Normal|Lillipup -> Lv. 16 -> Herdier -> Lv. 32 -> Stoutland|B/W: Route 10, P2 Laboratory; B2/W2: Route 1; X/Y: Friend Safari; S/M/US/UM: Route 6 (SOS)
+508|Stoutland|5|Normal|Lillipup -> Lv. 16 -> Herdier -> Lv. 32 -> Stoutland|B/W: Route 10 (Rustling Grass); B2/W2: Route 2 (Rustling Grass); S/M/US/UM: Evolve Herdier at Lv. 32
+509|Purrloin|5|Dark|Purrloin -> Lv. 20 -> Liepard|B/W: Route 2, Route 3, Dreamyard; B2/W2: Route 19, Route 20; X/Y: Route 5 (Breed Liepard); OR/AS: Route 114 (DexNav)
+510|Liepard|5|Dark|Purrloin -> Lv. 20 -> Liepard|B/W: Route 5, Route 9, Route 16; B2/W2: Route 5, Route 9; X/Y: Route 15, Friend Safari
+511|Pansage|5|Grass|Pansage -> Leaf Stone -> Simisage|B/W: Dreamyard (Gift if Snivy/Tepig? Gift if Oshawott), Pinwheel Forest; B2/W2: Pinwheel Forest; X/Y: Santalune Forest
+512|Simisage|5|Grass|Pansage -> Leaf Stone -> Simisage|All Gen 5–7: Use Leaf Stone on Pansage
+513|Pansear|5|Fire|Pansear -> Fire Stone -> Simisear|B/W: Dreamyard (Gift if Snivy), Pinwheel Forest; B2/W2: Pinwheel Forest; X/Y: Santalune Forest
+514|Simisear|5|Fire|Pansear -> Fire Stone -> Simisear|All Gen 5–7: Use Fire Stone on Pansear
+515|Panpour|5|Water|Panpour -> Water Stone -> Simipour|B/W: Dreamyard (Gift if Tepig), Pinwheel Forest; B2/W2: Pinwheel Forest; X/Y: Santalune Forest
+516|Simipour|5|Water|Panpour -> Water Stone -> Simipour|All Gen 5–7: Use Water Stone on Panpour
+517|Munna|5|Psychic|Munna -> Moon Stone -> Musharna|B/W/B2/W2: Dreamyard; X/Y: Friend Safari; OR/AS: Mirage Island
+518|Musharna|5|Psychic|Munna -> Moon Stone -> Musharna|B/W: Dreamyard (Fridays); All Gen 5–7: Use Moon Stone on Munna
+519|Pidove|5|Normal,Flying|Pidove -> Lv. 21 -> Tranquill -> Lv. 32 -> Unfezant|B/W: Route 3, Pinwheel Forest; B2/W2: Route 20, Castelia City; X/Y: Friend Safari (Tranquill); OR/AS: Route 104 (DexNav)
+520|Tranquill|5|Normal,Flying|Pidove -> Lv. 21 -> Tranquill -> Lv. 32 -> Unfezant|B/W: Route 6, Route 7, Dragonspiral Tower; B2/W2: Route 6; X/Y: Friend Safari
+521|Unfezant|5|Normal,Flying|Pidove -> Lv. 21 -> Tranquill -> Lv. 32 -> Unfezant|B/W: Route 12; B2/W2: Route 7, Route 12; All Gen 5–7: Evolve Tranquill at Lv. 32
+522|Blitzle|5|Electric|Blitzle -> Lv. 27 -> Zebstrika|B/W: Route 3; X/Y: Friend Safari (Breed Zebstrika); OR/AS: Mirage Mountain (Breed Zebstrika)
+523|Zebstrika|5|Electric|Blitzle -> Lv. 27 -> Zebstrika|B/W: Route 7; B2/W2: Route 7; X/Y: Friend Safari; OR/AS: Mirage Mountain
+524|Roggenrola|5|Rock|Roggenrola -> Lv. 25 -> Boldore -> Link Trade -> Gigalith|B/W: Wellspring Cave; B2/W2: Relic Passage; X/Y: Reflection Cave; OR/AS: Mirage Cave; S/M/US/UM: Ten Carat Hill
+525|Boldore|5|Rock|Roggenrola -> Lv. 25 -> Boldore -> Link Trade -> Gigalith|B/W/B2/W2: Chargestone Cave, Twist Mountain, Victory Road; X/Y: Friend Safari; S/M/US/UM: Vast Poni Canyon
+526|Gigalith|5|Rock|Roggenrola -> Lv. 25 -> Boldore -> Link Trade -> Gigalith|All Gen 5–7: Link Trade Boldore
+527|Woobat|5|Psychic,Flying|Woobat -> High Friendship -> Swoobat|B/W: Wellspring Cave, Chargestone Cave; B2/W2: Relic Passage, Clay Tunnel; X/Y: Reflection Cave, Glittering Cave
+528|Swoobat|5|Psychic,Flying|Woobat -> High Friendship -> Swoobat|All Gen 5–7: Level up Woobat with High Friendship; X/Y: Friend Safari
+529|Drilbur|5|Ground|Drilbur -> Lv. 31 -> Excadrill|B/W/B2/W2: Wellspring Cave, Chargestone Cave (Dust Clouds); X/Y: Friend Safari (Breed Excadrill); OR/AS: Mirage Cave (Breed Excadrill)
+530|Excadrill|5|Ground,Steel|Drilbur -> Lv. 31 -> Excadrill|B/W/B2/W2: Giant Chasm, Victory Road (Dust Clouds); X/Y: Friend Safari; OR/AS: Mirage Cave
+531|Audino|5|Normal|No evolution|B/W/B2/W2: Rustling Grass across Unova; X/Y: Route 6, Friend Safari; OR/AS: Mirage Cave/Island; US/UM: Ultra Space Wilds (Green Wormhole)
+532|Timburr|5|Fighting|Timburr -> Lv. 25 -> Gurdurr -> Link Trade -> Conkeldurr|B/W: Pinwheel Forest, Cold Storage; B2/W2: Relic Passage, Twist Mountain; X/Y: Route 18 (Breed Gurdurr); S/M: Akala Outskirts (Monday Island Scan - Conkeldurr)
+533|Gurdurr|5|Fighting|Timburr -> Lv. 25 -> Gurdurr -> Link Trade -> Conkeldurr|B/W/B2/W2: Twist Mountain, Victory Road; X/Y: Victory Road
+534|Conkeldurr|5|Fighting|Timburr -> Lv. 25 -> Gurdurr -> Link Trade -> Conkeldurr|S/M: Akala Outskirts (Monday Island Scan); All Gen 5–7: Link Trade Gurdurr
+535|Tympole|5|Water|Tympole -> Lv. 25 -> Palpitoad -> Lv. 36 -> Seismitoad|B/W: Pinwheel Forest; B2/W2: Route 8 (Breed Palpitoad); X/Y: Friend Safari (Breed Palpitoad); OR/AS: Route 102 (DexNav)
+536|Palpitoad|5|Water,Ground|Tympole -> Lv. 25 -> Palpitoad -> Lv. 36 -> Seismitoad|B/W/B2/W2: Route 8, Icirrus City, Moor of Icirrus; X/Y: Friend Safari
+537|Seismitoad|5|Water,Ground|Tympole -> Lv. 25 -> Palpitoad -> Lv. 36 -> Seismitoad|B/W/B2/W2: Route 8, Moor of Icirrus (Surf); All Gen 5–7: Evolve Palpitoad at Lv. 36
+538|Throh|5|Fighting|No evolution|B/W: Route 10, Pinwheel Forest; B2/W2: Route 15, Route 23; Y: Route 11; X/Y: Friend Safari; OR/AS: Route 112 (DexNav)
+539|Sawk|5|Fighting|No evolution|B/W: Route 10, Pinwheel Forest; B2/W2: Route 15, Route 23; X: Route 11; X/Y: Friend Safari; OR/AS: Route 112 (DexNav)
+540|Sewaddle|5|Bug,Grass|Sewaddle -> Lv. 20 -> Swadloon -> High Friendship -> Leavanny|B/W: Pinwheel Forest; B2/W2: Route 20; X/Y: Friend Safari (Swadloon); OR/AS: Route 101 (DexNav); S/M: Route 2 (Thursday Island Scan - Leavanny, breed)
+541|Swadloon|5|Bug,Grass|Sewaddle -> Lv. 20 -> Swadloon -> High Friendship -> Leavanny|B/W: Route 6, Lostlorn Forest; B2/W2: Route 6, Pinwheel Forest; X/Y: Friend Safari
+542|Leavanny|5|Bug,Grass|Sewaddle -> Lv. 20 -> Swadloon -> High Friendship -> Leavanny|B/W/B2/W2: Route 6 (Rustling Grass); S/M: Route 2 (Island Scan); All Gen 5–7: Level up Swadloon w/ High Friendship
+543|Venipede|5|Bug,Poison|Venipede -> Lv. 22 -> Whirlipede -> Lv. 30 -> Scolipede|B/W: Pinwheel Forest; B2/W2: Route 20 (Breed Whirlipede); X/Y: Route 6; S/M: Route 4 (Thursday Island Scan)
+544|Whirlipede|5|Bug,Poison|Venipede -> Lv. 22 -> Whirlipede -> Lv. 30 -> Scolipede|B/W/B2/W2: Lostlorn Forest, Pinwheel Forest; X/Y: Friend Safari; S/M: Route 4 (Island Scan)
+545|Scolipede|5|Bug,Poison|Venipede -> Lv. 22 -> Whirlipede -> Lv. 30 -> Scolipede|B/W/B2/W2: Lostlorn Forest (Rustling Grass); All Gen 5–7: Evolve Whirlipede at Lv. 30
+546|Cottonee|5|Grass,Fairy|Cottonee -> Sun Stone -> Whimsicott|Black/W2: Pinwheel Forest; OR/AS: Petalburg Woods (DexNav); Sun/US: Melemele Meadow, Poni Meadow; Moon/UM: Malie City (Trade Petilil)
+547|Whimsicott|5|Grass,Fairy|Cottonee -> Sun Stone -> Whimsicott|Black/W2: Abundant Shrine; All Gen 5–7: Use Sun Stone on Cottonee
+548|Petilil|5|Grass|Petilil -> Sun Stone -> Lilligant|White/B2: Pinwheel Forest; OR/AS: Petalburg Woods (DexNav); Moon/UM: Melemele Meadow, Poni Meadow; Sun/US: Malie City (Trade Cottonee)
+549|Lilligant|5|Grass|Petilil -> Sun Stone -> Lilligant|White/B2: Abundant Shrine; All Gen 5–7: Use Sun Stone on Petilil
+550|Basculin|5|Water|No evolution|B/W/B2/W2: Rivers & Lakes across Unova; X/Y: Route 21, Couriway Town; US/UM: Brooklet Hill (Fishing)
+551|Sandile|5|Ground,Dark|Sandile -> Lv. 29 -> Krokorok -> Lv. 40 -> Krookodile|B/W/B2/W2: Route 4, Desert Resort; X/Y: Route 9; OR/AS: Route 111 (DexNav); S/M/US/UM: Haina Desert
+552|Krokorok|5|Ground,Dark|Sandile -> Lv. 29 -> Krokorok -> Lv. 40 -> Krookodile|B/W/B2/W2: Relic Castle; X/Y: Friend Safari; S/M/US/UM: Haina Desert (SOS)
+553|Krookodile|5|Ground,Dark|Sandile -> Lv. 29 -> Krokorok -> Lv. 40 -> Krookodile|All Gen 5–7: Evolve Krokorok at Lv. 40
+554|Darumaka|5|Fire|Darumaka -> Lv. 35 -> Darmanitan|B/W/B2/W2: Route 4, Desert Resort; OR/AS: Mirage Island/Mountain
+555|Darmanitan|5|Fire|Darumaka -> Lv. 35 -> Darmanitan|B/W: Desert Resort (Zen Mode statues); B2/W2: Desert Resort; All Gen 5–7: Evolve Darumaka at Lv. 35
+556|Maractus|5|Grass|No evolution|B/W/B2/W2: Desert Resort; X/Y: Friend Safari; OR/AS: Mirage Cave/Desert
+557|Dwebble|5|Bug,Rock|Dwebble -> Lv. 34 -> Crustle|B/W/B2/W2: Desert Resort, Route 18; X/Y: Route 8, Ambrette Town (Rock Smash); OR/AS: Route 111 (DexNav)
+558|Crustle|5|Bug,Rock|Dwebble -> Lv. 34 -> Crustle|B/W/B2/W2: Route 18, Seaside Cave; X/Y: Friend Safari; US/UM: Ultra Space Wilds (Yellow Wormhole)
+559|Scraggy|5|Dark,Fighting|Scraggy -> Lv. 39 -> Scrafty|B/W/B2/W2: Route 4, Desert Resort; X/Y: Route 5 (Horde); OR/AS: Route 113 (DexNav); US: Route 15, Route 17
+560|Scrafty|5|Dark,Fighting|Scraggy -> Lv. 39 -> Scrafty|B/W/B2/W2: Route 1, Route 18; US: Route 17 (SOS), or evolve Scraggy at Lv. 39
+561|Sigilyph|5|Psychic,Flying|No evolution|B/W/B2/W2: Desert Resort; X/Y: Route 10; US/UM: Ultra Space Wilds (Blue Wormhole)
+562|Yamask|5|Ghost|Yamask -> Lv. 34 -> Cofagrigus|B/W/B2/W2: Relic Castle; OR/AS: Mirage Cave (Breed Cofagrigus)
+563|Cofagrigus|5|Ghost|Yamask -> Lv. 34 -> Cofagrigus|B/W/B2/W2: Relic Castle; OR/AS: Mirage Cave
+564|Tirtouga|5|Water,Rock|Tirtouga -> Lv. 37 -> Carracosta|B/W/B2/W2/X/Y/OR/AS: Revive Cover Fossil; Moon/UM: Konikoni City (Buy Cover Fossil)
+565|Carracosta|5|Water,Rock|Tirtouga -> Lv. 37 -> Carracosta|All Gen 5–7: Evolve Tirtouga at Lv. 37
+566|Archen|5|Rock,Flying|Archen -> Lv. 37 -> Archeops|B/W/B2/W2/X/Y/OR/AS: Revive Plume Fossil; Moon/UM: Konikoni City (Buy Plume Fossil)
+567|Archeops|5|Rock,Flying|Archen -> Lv. 37 -> Archeops|All Gen 5–7: Evolve Archen at Lv. 37
+568|Trubbish|5|Poison|Trubbish -> Lv. 36 -> Garbodor|B/W: Route 5, Route 16; B2/W2: Route 4, Virbank Complex; X/Y: Lost Hotel; OR/AS: Route 110 (DexNav); S/M/US/UM: Malie City (Outer Cape)
+569|Garbodor|5|Poison|Trubbish -> Lv. 36 -> Garbodor|B/W/B2/W2: Route 9; X/Y: Lost Hotel, Pokemon Village; S/M/US/UM: Malie City (Outer Cape SOS)
+570|Zorua|5|Dark|Zorua -> Lv. 30 -> Zoroark|B/W: Castelia City (Event); B2/W2: Driftveil City (N's Zorua Gift); X/Y: Breed Zoroark; OR/AS: Route 101 (DexNav); US/UM: Trainers' School
+571|Zoroark|5|Dark|Zorua -> Lv. 30 -> Zoroark|B/W: Lostlorn Forest (Event); X/Y: Pokemon Village, Route 20; US/UM: Poni Grove
+572|Minccino|5|Normal|Minccino -> Shiny Stone -> Cinccino|B/W/B2/W2: Route 5, Route 9, Cold Storage; X/Y: Friend Safari; OR/AS: Mirage Forest; US/UM: Malie City (Outer Cape)
+573|Cinccino|5|Normal|Minccino -> Shiny Stone -> Cinccino|B/W/B2/W2: Route 5/9 (Hidden Grotto / Rustling Grass); All Gen 5–7: Use Shiny Stone on Minccino
+574|Gothita|5|Psychic|Gothita -> Lv. 32 -> Gothorita -> Lv. 41 -> Gothitelle|Black/B2: Route 5, Route 16; X/Y: Route 20 (Breed Gothorita); OR/AS: Route 102 (DexNav); S/M: Melemele Meadow (Wednesday Island Scan - Gothitelle, breed)
+575|Gothorita|5|Psychic|Gothita -> Lv. 32 -> Gothorita -> Lv. 41 -> Gothitelle|Black/B2: Route 9, Strange House; X/Y: Pokemon Village, Route 20
+576|Gothitelle|5|Psychic|Gothita -> Lv. 32 -> Gothorita -> Lv. 41 -> Gothitelle|S/M: Melemele Meadow (Island Scan); All Gen 5–7: Evolve Gothorita at Lv. 41
+577|Solosis|5|Psychic|Solosis -> Lv. 32 -> Duosion -> Lv. 41 -> Reuniclus|White/W2: Route 5, Route 16; X: Route 11 (Breed Duosion); Y: Route 11; S/M: Route 16 (Saturday Island Scan - Duosion, breed)
+578|Duosion|5|Psychic|Solosis -> Lv. 32 -> Duosion -> Lv. 41 -> Reuniclus|White/W2: Route 9, Strange House; X/Y: Friend Safari; S/M: Route 16 (Island Scan)
+579|Reuniclus|5|Psychic|Solosis -> Lv. 32 -> Duosion -> Lv. 41 -> Reuniclus|All Gen 5–7: Evolve Duosion at Lv. 41
+580|Ducklett|5|Water,Flying|Ducklett -> Lv. 35 -> Swanna|B/W/B2/W2: Driftveil Drawbridge; X/Y: Route 7
+581|Swanna|5|Water,Flying|Ducklett -> Lv. 35 -> Swanna|B/W/B2/W2: Marvelous Bridge; X/Y: Friend Safari; US/UM: Ultra Space Wilds (Red Wormhole)
+582|Vanillite|5|Ice|Vanillite -> Lv. 35 -> Vanillish -> Lv. 47 -> Vanilluxe|B/W/B2/W2: Cold Storage, Dragonspiral Tower; X/Y: Frost Cavern (Horde); S/M/US/UM: Tapu Village (Hail SOS)
+583|Vanillish|5|Ice|Vanillite -> Lv. 35 -> Vanillish -> Lv. 47 -> Vanilluxe|B/W/B2/W2: Dragonspiral Tower; S/M/US/UM: Mount Lanakila (Hail SOS)
+584|Vanilluxe|5|Ice|Vanillite -> Lv. 35 -> Vanillish -> Lv. 47 -> Vanilluxe|S/M/US/UM: Tapu Village (Rare Hail SOS); All Gen 5–7: Evolve Vanillish at Lv. 47
+585|Deerling|5|Normal,Grass|Deerling -> Lv. 34 -> Sawsbuck|B/W/B2/W2: Route 6, Route 7, Dragonspiral Tower; X/Y: Breed Sawsbuck; OR/AS: Route 117 (DexNav)
+586|Sawsbuck|5|Normal,Grass|Deerling -> Lv. 34 -> Sawsbuck|B/W/B2/W2: Dragonspiral Tower; X/Y: Friend Safari; OR/AS: Evolve Deerling at Lv. 34
+587|Emolga|5|Electric,Flying|No evolution|B/W/B2/W2: Route 5–16 (Rustling Grass); X/Y: Route 10; S/M/US/UM: Poni Plains (Ambush Trees)
+588|Karrablast|5|Bug|Karrablast -> Trade specifically for Shelmet -> Escavalier|B/W/B2/W2: Route 6, Route 11; X/Y: Route 14, Route 19
+589|Escavalier|5|Bug,Steel|Karrablast -> Trade specifically for Shelmet -> Escavalier|All Gen 5–7: Link Trade Karrablast with Shelmet
+590|Foongus|5|Grass,Poison|Foongus -> Lv. 39 -> Amoonguss|B/W/B2/W2: Route 6, Route 7, Route 10; X/Y: Route 15, 16, 20
+591|Amoonguss|5|Grass,Poison|Foongus -> Lv. 39 -> Amoonguss|B/W/B2/W2: Route 10, Route 11, Route 22; X/Y: Route 20, Pokemon Village
+592|Frillish|5|Water,Ghost|Frillish -> Lv. 40 -> Jellicent|B/W/B2/W2: Driftveil City, Route 4, Route 17 (Surf); OR/AS: Route 105–131 (DexNav); US/UM: Kala'e Bay (Surf)
+593|Jellicent|5|Water,Ghost|Frillish -> Lv. 40 -> Jellicent|B/W/B2/W2: Undella Bay (Rippling Water); US/UM: Evolve Frillish at Lv. 40
+594|Alomomola|5|Water|No evolution|B/W/B2/W2: Route 4, Route 17, P2 Lab (Rippling Water); X/Y: Route 12 (Super Rod); OR/AS: Route 124 (DexNav); S/M/US/UM: Brooklet Hill, Route 9 (Fishing)
+595|Joltik|5|Bug,Electric|Joltik -> Lv. 36 -> Galvantula|B/W/B2/W2: Chargestone Cave; X/Y: Friend Safari (Breed Galvantula); OR/AS: Mirage Cave (Breed Galvantula)
+596|Galvantula|5|Bug,Electric|Joltik -> Lv. 36 -> Galvantula|X/Y: Friend Safari; OR/AS: Mirage Cave; All Gen 5–7: Evolve Joltik at Lv. 36
+597|Ferroseed|5|Grass,Steel|Ferroseed -> Lv. 40 -> Ferrothorn|B/W/B2/W2: Chargestone Cave; X/Y: Reflection Cave, Friend Safari
+598|Ferrothorn|5|Grass,Steel|Ferroseed -> Lv. 40 -> Ferrothorn|All Gen 5–7: Evolve Ferroseed at Lv. 40
+599|Klink|5|Steel|Klink -> Lv. 38 -> Klang -> Lv. 49 -> Klinklang|B/W/B2/W2: Chargestone Cave; X/Y: Friend Safari (Breed Klang); OR/AS: Mirage Cave (Breed Klang); S/M: Hau'oli City (Wednesday Island Scan)
+600|Klang|5|Steel|Klink -> Lv. 38 -> Klang -> Lv. 49 -> Klinklang|B2/W2: P2 Laboratory; X/Y: Friend Safari; OR/AS: Mirage Cave
+601|Klinklang|5|Steel|Klink -> Lv. 38 -> Klang -> Lv. 49 -> Klinklang|All Gen 5–7: Evolve Klang at Lv. 49
+602|Tynamo|5|Electric|Tynamo -> Lv. 39 -> Eelektrik -> Thunder Stone -> Eelektross|B/W/B2/W2: Chargestone Cave; OR/AS: Mirage Cave (Evolve/Breed Eelektrik); S/M: Poni Grove (Sunday Island Scan - Eelektross, breed)
+603|Eelektrik|5|Electric|Tynamo -> Lv. 39 -> Eelektrik -> Thunder Stone -> Eelektross|B2/W2: Seaside Cave; OR/AS: Mirage Cave
+604|Eelektross|5|Electric|Tynamo -> Lv. 39 -> Eelektrik -> Thunder Stone -> Eelektross|S/M: Poni Grove (Island Scan); All Gen 5–7: Use Thunder Stone on Eelektrik
+605|Elgyem|5|Psychic|Elgyem -> Lv. 42 -> Beheeyem|B/W/B2/W2: Celestial Tower; OR/AS: Mirage Island (Route 121/122 DexNav); US/UM: Mount Hokulani
+606|Beheeyem|5|Psychic|Elgyem -> Lv. 42 -> Beheeyem|OR/AS: Mirage Island; US/UM: Evolve Elgyem at Lv. 42
+607|Litwick|5|Ghost,Fire|Litwick -> Lv. 41 -> Lampent -> Dusk Stone -> Chandelure|B/W/B2/W2: Celestial Tower; X/Y: Lost Hotel; S/M: Hau'oli Cemetery (Saturday Island Scan); US/UM: Hau'oli Cemetery (Friday Island Scan)
+608|Lampent|5|Ghost,Fire|Litwick -> Lv. 41 -> Lampent -> Dusk Stone -> Chandelure|X/Y: Friend Safari; All Gen 5–7: Evolve Litwick at Lv. 41
+609|Chandelure|5|Ghost,Fire|Litwick -> Lv. 41 -> Lampent -> Dusk Stone -> Chandelure|All Gen 5–7: Use Dusk Stone on Lampent
+610|Axew|5|Dragon|Axew -> Lv. 38 -> Fraxure -> Lv. 48 -> Haxorus|B/W/B2/W2: Mistralton Cave; X/Y: Connecting Cave; OR/AS: Granite Cave (DexNav); S/M: Mount Hokulani (Saturday Island Scan); US/UM: Mount Hokulani (Monday Island Scan)
+611|Fraxure|5|Dragon|Axew -> Lv. 38 -> Fraxure -> Lv. 48 -> Haxorus|B2/W2: Nature Preserve; X/Y: Friend Safari; All Gen 5–7: Evolve Axew at Lv. 38
+612|Haxorus|5|Dragon|Axew -> Lv. 38 -> Fraxure -> Lv. 48 -> Haxorus|B2/W2: Nature Preserve (Static Shiny); All Gen 5–7: Evolve Fraxure at Lv. 48
+613|Cubchoo|5|Ice|Cubchoo -> Lv. 37 -> Beartic|B/W/B2/W2: Twist Mountain, Route 7 (Winter); X/Y: Frost Cavern (Horde); OR/AS: Shoal Cave (DexNav)
+614|Beartic|5|Ice|Cubchoo -> Lv. 37 -> Beartic|B/W/B2/W2: Dragonspiral Tower (Winter); X/Y: Frost Cavern, Friend Safari
+615|Cryogonal|5|Ice|No evolution|B/W/B2/W2: Twist Mountain (More common in Winter); X/Y: Frost Cavern
+616|Shelmet|5|Bug|Shelmet -> Trade specifically for Karrablast -> Accelgor|B/W/B2/W2: Icirrus City, Moor of Icirrus; X/Y: Route 14, Route 19
+617|Accelgor|5|Bug|Shelmet -> Trade specifically for Karrablast -> Accelgor|All Gen 5–7: Link Trade Shelmet with Karrablast
+618|Stunfisk|5|Ground,Electric|No evolution|B/W/B2/W2: Icirrus City, Moor of Icirrus, Route 8; X/Y: Route 14, Friend Safari; US/UM: Ultra Space Wilds (Blue Wormhole)
+619|Mienfoo|5|Fighting|Mienfoo -> Lv. 50 -> Mienshao|B/W/B2/W2: Dragonspiral Tower, Route 14; X/Y: Route 8; US/UM: Vast Poni Canyon
+620|Mienshao|5|Fighting|Mienfoo -> Lv. 50 -> Mienshao|B/W/B2/W2: Route 22, Route 23; X/Y: Friend Safari; US/UM: Evolve Mienfoo at Lv. 50
+621|Druddigon|5|Dragon|No evolution|B/W/B2/W2: Dragonspiral Tower, Victory Road; X/Y: Victory Road, Friend Safari; OR/AS: Meteor Falls (DexNav); US/UM: Resolution Cave
+622|Golett|5|Ground,Ghost|Golett -> Lv. 43 -> Golurk|B/W/B2/W2: Dragonspiral Tower; X: Route 10; US: Haina Desert (SOS)
+623|Golurk|5|Ground,Ghost|Golett -> Lv. 43 -> Golurk|B2/W2: Victory Road; X/Y: Friend Safari; US: Evolve Golett at Lv. 43
+624|Pawniard|5|Dark,Steel|Pawniard -> Lv. 52 -> Bisharp|B/W/B2/W2: Route 9, Route 11; X/Y: Route 15, Lost Hotel; US/UM: Route 17
+625|Bisharp|5|Dark,Steel|Pawniard -> Lv. 52 -> Bisharp|B/W/B2/W2: Route 11; X/Y: Friend Safari; US/UM: Route 17 (SOS)
+626|Bouffalant|5|Normal|No evolution|B/W: Route 10; B2/W2: Route 23; OR/AS: Mirage Island
+627|Rufflet|5|Normal,Flying|Rufflet -> Lv. 54 -> Braviary|White/W2: Route 10, Route 11, Route 23; X/Y: Friend Safari; OR/AS: Mirage Mountain (Breed Braviary); Sun/US: Route 3, Poni Plains
+628|Braviary|5|Normal,Flying|Rufflet -> Lv. 54 -> Braviary|W2: Route 4 (Mondays); OR/AS: Mirage Mountain; Sun/US: Poni Plains (Ambush)
+629|Vullaby|5|Dark,Flying|Vullaby -> Lv. 54 -> Mandibuzz|Black/B2: Route 10, Route 11, Route 23; X/Y: Friend Safari; OR/AS: Mirage Mountain (Breed Mandibuzz); Moon/UM: Route 3, Poni Plains
+630|Mandibuzz|5|Dark,Flying|Vullaby -> Lv. 54 -> Mandibuzz|B2: Route 4 (Thursdays); OR/AS: Mirage Mountain; Moon/UM: Poni Plains (Ambush)
+631|Heatmor|5|Fire|No evolution|B/W: Victory Road; B2/W2: Twist Mountain; X/Y: Route 18
+632|Durant|5|Bug,Steel|No evolution|B/W: Victory Road; B2/W2: Clay Tunnel; X/Y: Route 18, Terminus Cave
+633|Deino|5|Dark,Dragon|Deino -> Lv. 50 -> Zweilous -> Lv. 64 -> Hydreigon|B/W/B2/W2: Victory Road; X/Y: Breed Zweilous; OR/AS: Meteor Falls (DexNav); S/M: Ten Carat Hill (Tuesday Island Scan)
+634|Zweilous|5|Dark,Dragon|Deino -> Lv. 50 -> Zweilous -> Lv. 64 -> Hydreigon|B2/W2: Victory Road; X/Y: Victory Road
+635|Hydreigon|5|Dark,Dragon|Deino -> Lv. 50 -> Zweilous -> Lv. 64 -> Hydreigon|All Gen 5–7: Evolve Zweilous at Lv. 64
+636|Larvesta|5|Bug,Fire|Larvesta -> Lv. 59 -> Volcarona|B/W: Route 18 (Egg); B2/W2: Breed Volcarona; X/Y: Friend Safari; OR/AS: Mirage Island; US/UM: Lush Jungle (Cave)
+637|Volcarona|5|Bug,Fire|Larvesta -> Lv. 59 -> Volcarona|B/W/B2/W2: Relic Castle; US/UM: Lush Jungle (SOS), or evolve Larvesta at Lv. 59
+638|Cobalion|5|Steel,Fighting|Legendary (No evolution)|B/W: Mistralton Cave; B2/W2: Route 13; OR/AS: Pathless Plain; US/UM: Ultra Space Wilds (Green Wormhole)
+639|Terrakion|5|Rock,Fighting|Legendary (No evolution)|B/W: Victory Road; B2/W2: Route 22; OR/AS: Pathless Plain; US/UM: Ultra Space Wilds (Green Wormhole)
+640|Virizion|5|Grass,Fighting|Legendary (No evolution)|B/W: Pinwheel Forest; B2/W2: Route 11; OR/AS: Pathless Plain; US/UM: Ultra Space Wilds (Green Wormhole)
+641|Tornadus|5|Flying|Legendary (No evolution)|Black: Roaming Unova; OR: Soaring w/ Castform; US: Ultra Space Wilds (Red Wormhole)
+642|Thundurus|5|Electric,Flying|Legendary (No evolution)|White: Roaming Unova; AS: Soaring w/ Castform; UM: Ultra Space Wilds (Red Wormhole)
+643|Reshiram|5|Dragon,Fire|Legendary (No evolution)|Black: N's Castle; W2: Dragonspiral Tower; OR: Fabled Cave; US: Ultra Space Wilds (Green Wormhole)
+644|Zekrom|5|Dragon,Electric|Legendary (No evolution)|White: N's Castle; B2: Dragonspiral Tower; AS: Fabled Cave; UM: Ultra Space Wilds (Green Wormhole)
+645|Landorus|5|Ground,Flying|Legendary (No evolution)|B/W: Abundant Shrine (w/ Tornadus & Thundurus); OR/AS: Soaring; US/UM: Ultra Space Wilds (Red Wormhole w/ Tornadus & Thundurus)
+646|Kyurem|5|Dragon,Ice|Legendary (No evolution)|B/W/B2/W2: Giant Chasm; OR/AS: Gnarled Den (w/ Reshiram & Zekrom); US/UM: Ultra Space Wilds (Blue Wormhole w/ Reshiram & Zekrom)
+647|Keldeo|5|Water,Fighting|Mythical (No evolution)|Gen 5–7 Mythical Event distributions
+648|Meloetta|5|Normal,Psychic|Mythical (No evolution)|Gen 5–7 Mythical Event distributions
+649|Genesect|5|Bug,Steel|Mythical (No evolution)|Gen 5–7 Mythical Event distributions
+650|Chespin|6|Grass|Chespin -> Lv. 16 -> Quilladin -> Lv. 36 -> Chesnaught|X/Y: Aquacorde Town (Starter) or Shauna Post-Game Trade
+651|Quilladin|6|Grass|Chespin -> Lv. 16 -> Quilladin -> Lv. 36 -> Chesnaught|X/Y: Friend Safari (Grass), or evolve Chespin at Lv. 16
+652|Chesnaught|6|Grass,Fighting|Chespin -> Lv. 16 -> Quilladin -> Lv. 36 -> Chesnaught|X/Y/US/UM: Evolve Quilladin at Lv. 36
+653|Fennekin|6|Fire|Fennekin -> Lv. 16 -> Braixen -> Lv. 36 -> Delphox|X/Y: Aquacorde Town (Starter) or Shauna Post-Game Trade
+654|Braixen|6|Fire|Fennekin -> Lv. 16 -> Braixen -> Lv. 36 -> Delphox|X/Y: Friend Safari (Fire), or evolve Fennekin at Lv. 16
+655|Delphox|6|Fire,Psychic|Fennekin -> Lv. 16 -> Braixen -> Lv. 36 -> Delphox|X/Y/US/UM: Evolve Braixen at Lv. 36
+656|Froakie|6|Water|Froakie -> Lv. 16 -> Frogadier -> Lv. 36 -> Greninja|X/Y: Aquacorde Town (Starter) or Shauna Post-Game Trade
+657|Frogadier|6|Water|Froakie -> Lv. 16 -> Frogadier -> Lv. 36 -> Greninja|X/Y: Friend Safari (Water), or evolve Froakie at Lv. 16
+658|Greninja|6|Water,Dark|Froakie -> Lv. 16 -> Frogadier -> Lv. 36 -> Greninja|X/Y/US/UM: Evolve Frogadier at Lv. 36; S/M Demo: Ash-Greninja
+659|Bunnelby|6|Normal|Bunnelby -> Lv. 20 -> Diggersby|X/Y: Route 2, Route 3, Route 5, Route 22
+660|Diggersby|6|Normal,Ground|Bunnelby -> Lv. 20 -> Diggersby|X/Y: Route 22, Friend Safari
+661|Fletchling|6|Normal,Flying|Fletchling -> Lv. 17 -> Fletchinder -> Lv. 35 -> Talonflame|X/Y: Route 2, Route 3, Santalune Forest; S/M/US/UM: Route 8, Wela Volcano Park
+662|Fletchinder|6|Fire,Flying|Fletchling -> Lv. 17 -> Fletchinder -> Lv. 35 -> Talonflame|X/Y: Friend Safari; S/M/US/UM: Wela Volcano Park (SOS)
+663|Talonflame|6|Fire,Flying|Fletchling -> Lv. 17 -> Fletchinder -> Lv. 35 -> Talonflame|X/Y/S/M/US/UM: Evolve Fletchinder at Lv. 35
+664|Scatterbug|6|Bug|Scatterbug -> Lv. 9 -> Spewpa -> Lv. 12 -> Vivillon|X/Y: Route 2, Santalune Forest; US/UM: Hau'oli City (Monday Island Scan)
+665|Spewpa|6|Bug|Scatterbug -> Lv. 9 -> Spewpa -> Lv. 12 -> Vivillon|X/Y: Santalune Forest, or evolve Scatterbug at Lv. 9
+666|Vivillon|6|Bug,Flying|Scatterbug -> Lv. 9 -> Spewpa -> Lv. 12 -> Vivillon (Pattern by 3DS Region)|X/Y: Friend Safari, or evolve Spewpa at Lv. 12
+667|Litleo|6|Fire,Normal|Litleo -> Lv. 35 -> Pyroar|X/Y: Route 22; US/UM: Poni Plains (Breed Pyroar)
+668|Pyroar|6|Fire,Normal|Litleo -> Lv. 35 -> Pyroar|X/Y: Friend Safari; US/UM: Poni Plains
+669|Flabebe|6|Fairy|Flabebe -> Lv. 19 -> Floette -> Shiny Stone -> Florges|X/Y: Route 4, Route 7; US/UM: Melemele Meadow
+670|Floette|6|Fairy|Flabebe -> Lv. 19 -> Floette -> Shiny Stone -> Florges|X/Y: Friend Safari; US/UM: Ula'ula Meadow, Poni Meadow
+671|Florges|6|Fairy|Flabebe -> Lv. 19 -> Floette -> Shiny Stone -> Florges|X/Y/US/UM: Use Shiny Stone on Floette
+672|Skiddo|6|Grass|Skiddo -> Lv. 32 -> Gogoat|X/Y: Route 5
+673|Gogoat|6|Grass|Skiddo -> Lv. 32 -> Gogoat|X/Y: Friend Safari, or evolve Skiddo at Lv. 32
+674|Pancham|6|Fighting|Pancham -> Lv. 32 with Dark-type in party -> Pangoro|X/Y: Route 5; S/M/US/UM: Route 10, Route 11, Route 17
+675|Pangoro|6|Fighting,Dark|Pancham -> Lv. 32 with Dark-type in party -> Pangoro|X/Y: Friend Safari; S/M/US/UM: Route 10/11/17 (SOS)
+676|Furfrou|6|Normal|No evolution|X/Y: Route 5; US/UM: Route 2, Poni Plains
+677|Espurr|6|Psychic|Espurr -> Lv. 25 -> Meowstic|X/Y: Route 6
+678|Meowstic|6|Psychic|Espurr -> Lv. 25 -> Meowstic (Form differs by gender)|X/Y: Friend Safari, or evolve Espurr at Lv. 25
+679|Honedge|6|Steel,Ghost|Honedge -> Lv. 35 -> Doublade -> Dusk Stone -> Aegislash|X/Y: Route 6; S/M: Akala Outskirts (Wednesday Island Scan); US/UM: Akala Outskirts (Wednesday Island Scan)
+680|Doublade|6|Steel,Ghost|Honedge -> Lv. 35 -> Doublade -> Dusk Stone -> Aegislash|X/Y/S/M/US/UM: Evolve Honedge at Lv. 35
+681|Aegislash|6|Steel,Ghost|Honedge -> Lv. 35 -> Doublade -> Dusk Stone -> Aegislash|X/Y/S/M/US/UM: Use Dusk Stone on Doublade
+682|Spritzee|6|Fairy|Spritzee -> Trade w/ Sachet -> Aromatisse|Y: Route 7
+683|Aromatisse|6|Fairy|Spritzee -> Trade w/ Sachet -> Aromatisse|X/Y: Link Trade Spritzee holding Sachet
+684|Swirlix|6|Fairy|Swirlix -> Trade w/ Whipped Dream -> Slurpuff|X: Route 7
+685|Slurpuff|6|Fairy|Swirlix -> Trade w/ Whipped Dream -> Slurpuff|X/Y: Link Trade Swirlix holding Whipped Dream
+686|Inkay|6|Dark,Psychic|Inkay -> Lv. 30 while holding 3DS upside down -> Malamar|X/Y: Route 8, Azure Bay; US/UM: Route 1 (Hau'oli Outskirts), Poni Breaker Coast
+687|Malamar|6|Dark,Psychic|Inkay -> Lv. 30 while holding 3DS upside down -> Malamar|X/Y/US/UM: Level up Inkay >= Lv. 30 with console held upside down
+688|Binacle|6|Rock,Water|Binacle -> Lv. 39 -> Barbaracle|X/Y: Route 8, Ambrette Town, Cyllage City (Rock Smash)
+689|Barbaracle|6|Rock,Water|Binacle -> Lv. 39 -> Barbaracle|X/Y: Friend Safari; US/UM: Ultra Space Wilds (Yellow Wormhole)
+690|Skrelp|6|Poison,Water|Skrelp -> Lv. 48 -> Dragalge|Y: Route 8, Ambrette Town, Cyllage City (Good Rod); AS: Route 105–134 (DexNav); UM: Poni Breaker Coast (Breed Dragalge)
+691|Dragalge|6|Poison,Dragon|Skrelp -> Lv. 48 -> Dragalge|Y: Route 8 (Super Rod); UM: Poni Breaker Coast (SOS)
+692|Clauncher|6|Water|Clauncher -> Lv. 37 -> Clawitzer|X: Route 8, Ambrette Town, Cyllage City (Good Rod); OR: Route 105–134 (DexNav); US: Poni Wilds (Breed Clawitzer)
+693|Clawitzer|6|Water|Clauncher -> Lv. 37 -> Clawitzer|X: Cyllage City (Super Rod); US: Poni Wilds (SOS)
+694|Helioptile|6|Electric,Normal|Helioptile -> Sun Stone -> Heliolisk|X/Y: Route 9
+695|Heliolisk|6|Electric,Normal|Helioptile -> Sun Stone -> Heliolisk|X/Y: Use Sun Stone on Helioptile; US/UM: Ultra Space Wilds (Yellow Wormhole)
+696|Tyrunt|6|Rock,Dragon|Tyrunt -> Lv. 39 (Daytime) -> Tyrantrum|X/Y: Revive Jaw Fossil (Ambrette Town); US: Konikoni City (Buy Jaw Fossil)
+697|Tyrantrum|6|Rock,Dragon|Tyrunt -> Lv. 39 (Daytime) -> Tyrantrum|X/Y/US/UM: Level up Tyrunt >= Lv. 39 during Daytime
+698|Amaura|6|Rock,Ice|Amaura -> Lv. 39 (Nighttime) -> Aurorus|X/Y: Revive Sail Fossil (Ambrette Town); UM: Konikoni City (Buy Sail Fossil)
+699|Aurorus|6|Rock,Ice|Amaura -> Lv. 39 (Nighttime) -> Aurorus|X/Y/US/UM: Level up Amaura >= Lv. 39 during Nighttime
+700|Sylveon|6|Fairy|Eevee -> Level up knowing a Fairy-type move + 2+ Affection hearts -> Sylveon|X/Y/OR/AS/S/M/US/UM: Level up Eevee with a Fairy move & 2+ Refresh/Amie hearts; S/M/US/UM: Route 4 (Rare Day SOS)
+701|Hawlucha|6|Fighting,Flying|No evolution|X/Y: Route 10; US/UM: Route 3, Route 2 (NPC Trade for Spearow)
+702|Dedenne|6|Electric,Fairy|No evolution|X/Y: Route 11; US/UM: Blush Mountain
+703|Carbink|6|Rock,Fairy|No evolution|X/Y: Reflection Cave; S/M/US/UM: Ten Carat Hill, Vast Poni Canyon
+704|Goomy|6|Dragon|Goomy -> Lv. 40 -> Sliggoo -> Lv. 50 in Rain/Fog -> Goodra|X/Y: Route 14; S/M/US/UM: Route 17, Lush Jungle (Rain SOS)
+705|Sliggoo|6|Dragon|Goomy -> Lv. 40 -> Sliggoo -> Lv. 50 in Rain/Fog -> Goodra|X/Y: Friend Safari; S/M/US/UM: Exeggutor Island (Rain SOS)
+706|Goodra|6|Dragon|Goomy -> Lv. 40 -> Sliggoo -> Lv. 50 in overworld Rain/Fog -> Goodra|X/Y/S/M/US/UM: Level up Sliggoo >= Lv. 50 while raining in the overworld
+707|Klefki|6|Steel,Fairy|No evolution|X/Y: Route 15, Route 16, Lost Hotel; S/M/US/UM: Thrifty Megamart
+708|Phantump|6|Ghost,Grass|Phantump -> Link Trade -> Trevenant|X/Y: Route 16; OR/AS: Petalburg Woods (DexNav); S/M/US/UM: Memorial Hill
+709|Trevenant|6|Ghost,Grass|Phantump -> Link Trade -> Trevenant|X/Y: Route 20, Pokemon Village; S/M/US/UM: Tapu Village (SOS), or Link Trade Phantump
+710|Pumpkaboo|6|Ghost,Grass|Pumpkaboo -> Link Trade -> Gourgeist|X/Y: Route 16
+711|Gourgeist|6|Ghost,Grass|Pumpkaboo -> Link Trade -> Gourgeist|X/Y: Link Trade Pumpkaboo
+712|Bergmite|6|Ice|Bergmite -> Lv. 37 -> Avalugg|X/Y: Frost Cavern
+713|Avalugg|6|Ice|Bergmite -> Lv. 37 -> Avalugg|X/Y: Friend Safari, or evolve Bergmite at Lv. 37
+714|Noibat|6|Flying,Dragon|Noibat -> Lv. 48 -> Noivern|X/Y: Terminus Cave, Victory Road; US/UM: Verdant Cavern, Resolution Cave
+715|Noivern|6|Flying,Dragon|Noibat -> Lv. 48 -> Noivern|X/Y: Friend Safari; US/UM: Resolution Cave, or evolve Noibat at Lv. 48
+716|Xerneas|6|Fairy|Legendary (No evolution)|X: Team Flare Secret HQ; US: Ultra Space Wilds (Green Wormhole)
+717|Yveltal|6|Dark,Flying|Legendary (No evolution)|Y: Team Flare Secret HQ; UM: Ultra Space Wilds (Red Wormhole)
+718|Zygarde|6|Dragon,Ground|Legendary (Assemble Zygarde Cells/Cores in Alola)|X/Y: Terminus Cave; S/M: Route 16 (Assemble Cube); US/UM: Resolution Cave
+719|Diancie|6|Rock,Fairy|Mythical (No evolution)|Gen 6–7 Mythical Event distributions
+720|Hoopa|6|Psychic,Ghost|Mythical (No evolution)|Gen 6–7 Mythical Event distributions
+721|Volcanion|6|Fire,Water|Mythical (No evolution)|Gen 6–7 Mythical Event distributions
+722|Rowlet|7|Grass,Flying|Rowlet -> Lv. 17 -> Dartrix -> Lv. 34 -> Decidueye|S/M/US/UM: Iki Town / Route 1 (Starter)
+723|Dartrix|7|Grass,Flying|Rowlet -> Lv. 17 -> Dartrix -> Lv. 34 -> Decidueye|S/M/US/UM: Evolve Rowlet at Lv. 17
+724|Decidueye|7|Grass,Ghost|Rowlet -> Lv. 17 -> Dartrix -> Lv. 34 -> Decidueye|S/M/US/UM: Evolve Dartrix at Lv. 34
+725|Litten|7|Fire|Litten -> Lv. 17 -> Torracat -> Lv. 34 -> Incineroar|S/M/US/UM: Iki Town / Route 1 (Starter)
+726|Torracat|7|Fire|Litten -> Lv. 17 -> Torracat -> Lv. 34 -> Incineroar|S/M/US/UM: Evolve Litten at Lv. 17
+727|Incineroar|7|Fire,Dark|Litten -> Lv. 17 -> Torracat -> Lv. 34 -> Incineroar|S/M/US/UM: Evolve Torracat at Lv. 34
+728|Popplio|7|Water|Popplio -> Lv. 17 -> Brionne -> Lv. 34 -> Primarina|S/M/US/UM: Iki Town / Route 1 (Starter)
+729|Brionne|7|Water|Popplio -> Lv. 17 -> Brionne -> Lv. 34 -> Primarina|S/M/US/UM: Evolve Popplio at Lv. 17
+730|Primarina|7|Water,Fairy|Popplio -> Lv. 17 -> Brionne -> Lv. 34 -> Primarina|S/M/US/UM: Evolve Brionne at Lv. 34
+731|Pikipek|7|Normal,Flying|Pikipek -> Lv. 14 -> Trumbeak -> Lv. 28 -> Toucannon|S/M/US/UM: Route 1, Route 4, Route 5, Route 6
+732|Trumbeak|7|Normal,Flying|Pikipek -> Lv. 14 -> Trumbeak -> Lv. 28 -> Toucannon|S/M/US/UM: Route 5, Route 8, Lush Jungle, Poni Grove
+733|Toucannon|7|Normal,Flying|Pikipek -> Lv. 14 -> Trumbeak -> Lv. 28 -> Toucannon|S/M/US/UM: Poni Plains (Ambush), or evolve Trumbeak at Lv. 28
+734|Yungoos|7|Normal|Yungoos -> Lv. 20 (Daytime) -> Gumshoos|S/M/US/UM: Route 1–6 (Daytime)
+735|Gumshoos|7|Normal|Yungoos -> Lv. 20 (Daytime) -> Gumshoos|S/M/US/UM: Route 10, Route 15, Route 17, Poni Plains (Daytime)
+736|Grubbin|7|Bug|Grubbin -> Lv. 20 -> Charjabug -> Level up in Special Magnetic Field -> Vikavolt|S/M/US/UM: Route 1, Route 4, Route 5, Route 6
+737|Charjabug|7|Bug,Electric|Grubbin -> Lv. 20 -> Charjabug -> Level up in Vast Poni Canyon / Blush Mountain -> Vikavolt|S/M/US/UM: Blush Mountain, or evolve Grubbin at Lv. 20
+738|Vikavolt|7|Bug,Electric|Grubbin -> Lv. 20 -> Charjabug -> Level up at Vast Poni Canyon (S/M) or Blush Mountain (US/UM) -> Vikavolt|S/M: Vast Poni Canyon; US/UM: Blush Mountain / Vast Poni Canyon
+739|Crabrawler|7|Fighting|Crabrawler -> Level up at Mount Lanakila -> Crabominable|S/M/US/UM: Berry Piles across all 4 islands
+740|Crabominable|7|Fighting,Ice|Crabrawler -> Level up at Mount Lanakila -> Crabominable|S/M/US/UM: Level up Crabrawler anywhere on Mount Lanakila
+741|Oricorio|7|Fire,Flying|No evolution (Change style via Red/Yellow/Pink/Purple Nectar)|S/M/US/UM: Melemele, Ula'ula, Royal Avenue, Poni Meadow (Nectar changes type & style)
+742|Cutiefly|7|Bug,Fairy|Cutiefly -> Lv. 25 -> Ribombee|S/M/US/UM: Route 2, Route 3, Melemele Meadow
+743|Ribombee|7|Bug,Fairy|Cutiefly -> Lv. 25 -> Ribombee|S/M/US/UM: Ula'ula Meadow, Poni Meadow, Poni Plains
+744|Rockruff|7|Rock|Rockruff -> Lv. 25 (Day: Midday / Night: Midnight / Own Tempo Dusk 5-6 PM) -> Lycanroc|S/M/US/UM: Ten Carat Hill
+745|Lycanroc|7|Rock|Rockruff -> Lv. 25 (Day: Midday / Night: Midnight / Dusk Event: 5-6 PM) -> Lycanroc|S/M/US/UM: Vast Poni Canyon (Day/Night)
+746|Wishiwashi|7|Water|No evolution (Schooling form at Lv. 20+)|S/M/US/UM: Route 7, Route 8, Route 9, Brooklet Hill, Melemele Sea (Fishing)
+747|Mareanie|7|Poison,Water|Mareanie -> Lv. 38 -> Toxapex|S/M/US/UM: Route 9, Melemele Sea (SOS called by Corsola)
+748|Toxapex|7|Poison,Water|Mareanie -> Lv. 38 -> Toxapex|S/M/US/UM: Evolve Mareanie at Lv. 38
+749|Mudbray|7|Ground|Mudbray -> Lv. 30 -> Mudsdale|S/M/US/UM: Route 4, Route 6, Route 12, Paniola Ranch
+750|Mudsdale|7|Ground|Mudbray -> Lv. 30 -> Mudsdale|S/M/US/UM: Poni Plains, or evolve Mudbray at Lv. 30
+751|Dewpider|7|Water,Bug|Dewpider -> Lv. 22 -> Araquanid|S/M/US/UM: Brooklet Hill (Daytime)
+752|Araquanid|7|Water,Bug|Dewpider -> Lv. 22 -> Araquanid|S/M/US/UM: Malie Garden (Daytime), or evolve Dewpider at Lv. 22
+753|Fomantis|7|Grass|Fomantis -> Lv. 34 (Daytime) -> Lurantis|S/M/US/UM: Route 5, Lush Jungle
+754|Lurantis|7|Grass|Fomantis -> Lv. 34 (Daytime) -> Lurantis|S/M/US/UM: Level up Fomantis >= Lv. 34 during Daytime
+755|Morelull|7|Grass,Fairy|Morelull -> Lv. 24 -> Shiinotic|S/M/US/UM: Route 11, Brooklet Hill, Lush Jungle (Nighttime)
+756|Shiinotic|7|Grass,Fairy|Morelull -> Lv. 24 -> Shiinotic|S/M/US/UM: Evolve Morelull at Lv. 24
+757|Salandit|7|Poison,Fire|Salandit (Female) -> Lv. 33 -> Salazzle|S/M/US/UM: Route 8, Wela Volcano Park
+758|Salazzle|7|Poison,Fire|Salandit (Female) -> Lv. 33 -> Salazzle|S/M/US/UM: Evolve Female Salandit at Lv. 33
+759|Stufful|7|Normal,Fighting|Stufful -> Lv. 27 -> Bewear|S/M/US/UM: Route 8, Akala Outskirts
+760|Bewear|7|Normal,Fighting|Stufful -> Lv. 27 -> Bewear|S/M/US/UM: Poni Gauntlet, or evolve Stufful at Lv. 27
+761|Bounsweet|7|Grass|Bounsweet -> Lv. 18 -> Steenee -> Level up knowing Stomp -> Tsareena|S/M/US/UM: Lush Jungle, Route 5 (Trade Lillipup in Route 5)
+762|Steenee|7|Grass|Bounsweet -> Lv. 18 -> Steenee -> Level up knowing Stomp -> Tsareena|S/M/US/UM: Poni Grove (USUM), or evolve Bounsweet at Lv. 18
+763|Tsareena|7|Grass|Bounsweet -> Lv. 18 -> Steenee -> Level up knowing Stomp -> Tsareena|S/M/US/UM: Teach Steenee Stomp (Lv. 29) and level up
+764|Comfey|7|Fairy|No evolution|S/M/US/UM: Lush Jungle
+765|Oranguru|7|Normal,Psychic|No evolution|Moon/UM: Lush Jungle
+766|Passimian|7|Fighting|No evolution|Sun/US: Lush Jungle
+767|Wimpod|7|Bug,Water|Wimpod -> Lv. 30 -> Golisopod|S/M/US/UM: Route 8, Poni Breaker Coast (Chase into hole)
+768|Golisopod|7|Bug,Water|Wimpod -> Lv. 30 -> Golisopod|S/M/US/UM: Evolve Wimpod at Lv. 30
+769|Sandygast|7|Ghost,Ground|Sandygast -> Lv. 42 -> Palossand|S/M/US/UM: Hano Beach (Moving Sand Clouds)
+770|Palossand|7|Ghost,Ground|Sandygast -> Lv. 42 -> Palossand|S/M/US/UM: Evolve Sandygast at Lv. 42
+771|Pyukumuku|7|Water|No evolution|S/M/US/UM: Route 7, Hano Beach
+772|Type: Null|7|Normal|Type: Null -> High Friendship -> Silvally|S/M: Aether Paradise (Gladion Gift); US/UM: Ancient Poni Path (Wicke Gift)
+773|Silvally|7|Normal|Type: Null -> High Friendship -> Silvally (Type changes via Memory discs)|S/M/US/UM: Level up Type: Null with High Friendship
+774|Minior|7|Rock,Flying|No evolution|S/M/US/UM: Mount Hokulani
+775|Komala|7|Normal|No evolution|S/M/US/UM: Route 11
+776|Turtonator|7|Fire,Dragon|No evolution|Sun/US: Blush Mountain
+777|Togedemaru|7|Electric,Steel|No evolution|S/M/US/UM: Blush Mountain
+778|Mimikyu|7|Ghost,Fairy|No evolution|S/M/US/UM: Thrifty Megamart
+779|Bruxish|7|Water,Psychic|No evolution|S/M/US/UM: Route 13, Route 14, Route 15, Seafolk Village (Fishing)
+780|Drampa|7|Normal,Dragon|No evolution|Moon/UM: Mount Lanakila
+781|Dhelmise|7|Ghost,Grass|No evolution|S/M/US/UM: Seafolk Village (Steelix Boat Fishing)
+782|Jangmo-o|7|Dragon|Jangmo-o -> Lv. 35 -> Hakamo-o -> Lv. 45 -> Kommo-o|S/M/US/UM: Vast Poni Canyon
+783|Hakamo-o|7|Dragon,Fighting|Jangmo-o -> Lv. 35 -> Hakamo-o -> Lv. 45 -> Kommo-o|S/M/US/UM: Vast Poni Canyon (SOS)
+784|Kommo-o|7|Dragon,Fighting|Jangmo-o -> Lv. 35 -> Hakamo-o -> Lv. 45 -> Kommo-o|S/M/US/UM: Vast Poni Canyon (Rare SOS), or evolve Hakamo-o at Lv. 45
+785|Tapu Koko|7|Electric,Fairy|Legendary (No evolution)|S/M/US/UM: Ruins of Conflict (Melemele Island)
+786|Tapu Lele|7|Psychic,Fairy|Legendary (No evolution)|S/M/US/UM: Ruins of Life (Akala Island)
+787|Tapu Bulu|7|Grass,Fairy|Legendary (No evolution)|S/M/US/UM: Ruins of Abundance (Ula'ula Island)
+788|Tapu Fini|7|Water,Fairy|Legendary (No evolution)|S/M/US/UM: Ruins of Hope (Poni Island)
+789|Cosmog|7|Psychic|Cosmog -> Lv. 43 -> Cosmoem -> Lv. 53 (Solgaleo in Sun/US; Lunala in Moon/UM)|S/M/US/UM: Lake of the Sunne / Lake of the Moone (Post-Game Gift)
+790|Cosmoem|7|Psychic|Cosmog -> Lv. 43 -> Cosmoem -> Lv. 53 -> Solgaleo (Sun/US) or Lunala (Moon/UM)|S/M/US/UM: Evolve Cosmog at Lv. 43
+791|Solgaleo|7|Psychic,Steel|Cosmog -> Lv. 43 -> Cosmoem -> Lv. 53 (Sun/US) -> Solgaleo|Sun/US: Altar of the Sunne, or evolve Cosmoem at Lv. 53 in Sun/US
+792|Lunala|7|Psychic,Ghost|Cosmog -> Lv. 43 -> Cosmoem -> Lv. 53 (Moon/UM) -> Lunala|Moon/UM: Altar of the Moone, or evolve Cosmoem at Lv. 53 in Moon/UM
+793|Nihilego|7|Rock,Poison|Ultra Beast (No evolution)|S/M: Diglett's Tunnel / Wela Volcano; US/UM: Ultra Deep Sea (White Wormhole)
+794|Buzzwole|7|Bug,Fighting|Ultra Beast (No evolution)|Sun: Melemele Meadow; US: Ultra Jungle (White Wormhole)
+795|Pheromosa|7|Bug,Fighting|Ultra Beast (No evolution)|Moon: Verdant Cavern; UM: Ultra Desert (White Wormhole)
+796|Xurkitree|7|Electric|Ultra Beast (No evolution)|S/M: Lush Jungle / Memorial Hill; US/UM: Ultra Plant (White Wormhole)
+797|Celesteela|7|Steel,Flying|Ultra Beast (No evolution)|Moon: Haina Desert / Malie Garden; UM: Ultra Crater (White Wormhole)
+798|Kartana|7|Grass,Steel|Ultra Beast (No evolution)|Sun: Malie Garden / Route 17; US: Ultra Forest (White Wormhole)
+799|Guzzlord|7|Dark,Dragon|Ultra Beast (No evolution)|S/M: Resolution Cave; US/UM: Ultra Ruin (White Wormhole)
+800|Necrozma|7|Psychic|Legendary (Fuses w/ Solgaleo/Lunala via N-Solarizer/N-Lunarizer)|S/M: Ten Carat Hill; US/UM: Mount Lanakila (Story)
+801|Magearna|7|Steel,Fairy|Mythical (No evolution)|S/M/US/UM: Hau'oli City Delivery Man (Official QR Code Scan)
+802|Marshadow|7|Fighting,Ghost|Mythical (No evolution)|S/M/US/UM: Mythical Event distribution
+803|Poipole|7|Poison|Poipole -> Level up knowing Dragon Pulse -> Naganadel|US/UM: Ultra Megalopolis (Ultra Recon Squad Gift)
+804|Naganadel|7|Poison,Dragon|Poipole -> Level up knowing Dragon Pulse -> Naganadel|US/UM: Move Reminder for Dragon Pulse and level up Poipole
+805|Stakataka|7|Rock,Steel|Ultra Beast (No evolution)|UM: Poni Grove (Post-Game Ultra Recon Squad)
+806|Blacephalon|7|Fire,Ghost|Ultra Beast (No evolution)|US: Poni Grove (Post-Game Ultra Recon Squad)
+807|Zeraora|7|Electric|Mythical (No evolution)|US/UM: Mythical Event distribution
